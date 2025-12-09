@@ -1,0 +1,307 @@
+/* {
+    outline: 1px solid red;
+ }*/
+
+.roadmap .center {
+    padding-left: 20px;
+    display: flex;
+    flex: column;
+    align-items: center;
+}
+
+.roadmap-header {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.roadmap .view-mode-button {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    width: 100px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+    background-color: var(--color-accent);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 1.5);
+    z-index: 5;
+}
+
+.roadmap .view-mode-button:hover {
+    background-color: var(--color-primary);
+}
+
+.mode-buttons button {
+    display: flex;
+    width: 40px;
+    height: 28px;
+    margin: 0px;
+    align-items: center;
+}
+
+.view-mode-button {
+    border-radius: 0px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border: 1px solid white;
+    border-right: 0.5px solid white;
+}
+
+.edit-mode-button {
+    border-radius: 0px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border: 1px solid white;
+    border-left: 0.5px solid white;
+}
+
+.eye-icon, .pencil-icon {
+    height: 15px;
+}
+
+.roadmap-reset-button {
+    height: 30px;
+    margin: 0;
+    margin-left: 20px;
+    width: 100px;
+    font-size: 15px;
+    border-radius: 10px;  
+}
+
+.outstanding-courses-button {
+    height: 35px;
+    width: 200px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+.graph {
+    display: flex;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    top: 0;
+    margin-top: 50px;
+    overflow-x: auto;
+}
+
+.graph::after {
+  content: "";
+  flex: 0 0 20px;
+}
+
+.semester-card {
+    width: 200px;
+    height: fit-content;
+    background-color: var(--color-surface);
+    padding: 10px;
+    padding-top: 5px;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.semester-year-text {
+    display: flex;
+    justify-content: center;
+}
+
+.semester-year-text .checkbox {
+    margin-left: 20px;
+}
+
+.course-card-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.viewable-course-card {
+    position: relative;
+    width: 170px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.viewable-course-card.non-elective {
+    background-color: #456990;
+}
+
+.viewable-course-card.mpe {
+    background-color: #49beaa;
+}
+
+.viewable-course-card.bde{
+    background-color: #ef767a;
+}
+
+.viewable-course-card.closed{
+    opacity: 50%;
+}
+
+.viewable-course-card .view-details-button {
+    background-color: transparent;
+    margin: 0;
+    width: 30px;
+}
+
+.viewable-course-card .clickable-course-card {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    width: 60px;
+    margin-left: 60px;
+}
+
+.viewable-course-card .checkbox, .semester-card .checkbox {
+    align-items: center;
+    padding-left: 2px;
+    transform: scale(1.5);
+    accent-color: var(--color-muted);
+}
+
+.viewable-course-card .checkbox {
+    margin-left: 25px;
+}
+
+.arrow-icon {
+    color: var(--color-text);
+}
+
+.editable-course-card {
+    position: relative;
+    justify-content: space-between;
+    background-color: #456990;
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+
+/*.editable-course-card .delete-button svg path {
+    position: absolute;
+    align-items: center;
+    width: 50px;
+}*/
+
+.placeholder-course-card {
+    position: relative;
+    justify-content: space-between;
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.placeholder-course-card.unfilled {
+    background-color: var(--color-muted);
+    color: var(--color-text);
+    opacity: 50%;
+    border: 1px dotted var(--color-text);
+}
+
+.placeholder-course-card.filled.mpe {
+    background-color: #49beaa;
+}
+
+.placeholder-course-card.filled.bde {
+    background-color: #ef767a;
+}
+
+.add-course-button {
+    position: relative;
+    background-color: var(--color-accent);
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    margin: 10px;
+}
+
+.add-course-button :hover {
+    background-color: var(--color-primary);
+}
+
+.roadmap .profile-info {
+    font-weight: bold;
+}
+
+.roadmap .selection-tab {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 450px;
+    height: 100vh;
+    background-color: var(--color-surface);
+    padding: 20px;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+    padding: 20px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+.course-option {
+    display: flex;
+    border-radius: 5px;
+    height: 50px;
+    background: var(--color-muted);
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px;
+    width: 390px;
+    align-items: center;
+}
+
+.course-options-dropdown {
+    width: 380px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+}
+
+.close-selection-tab-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.close-selection-tab-button svg {
+    width: 30px;
+    height: 30px;
+}
+
+.roadmap .selection-tab .add-course-button {
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 0;
+}
+
+.pen-icon {
+    margin-right: 10px;
+}

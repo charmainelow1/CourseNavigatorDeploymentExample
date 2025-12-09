@@ -1,0 +1,32 @@
+/* {
+    outline: 1px solid red;
+}*/
+
+.load-page {
+    background-color: var(--color-bg);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+}
+
+.load-page-small {
+    background-color: var(--color-bg);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--color-text);
+    font-size: 18px;
+}
+
+.load-page-small .loader-spinner {
+    position: relative;
+    top: -100px;
+}

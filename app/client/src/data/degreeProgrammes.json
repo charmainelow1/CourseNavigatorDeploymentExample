@@ -1,0 +1,100 @@
+[
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Computer Engineering",
+    "degreeCode": "CE",
+    "cohorts": {
+      "2021": ["Normal", "Polytechnic", "Accelerated Bachelor"],
+      "2022": [
+        "Normal",
+        "Polytechnic (PI)",
+        "Polytechnic (PA)",
+        "Accelerated Bachelor"
+      ],
+      "2023": [
+        "Normal",
+        "Polytechnic (PI)",
+        "Polytechnic (PA)",
+        "Accelerated Bachelor"
+      ],
+      "2024": [
+        "Normal",
+        "Polytechnic (PI)",
+        "Polytechnic (PA)",
+        "Accelerated Bachelor"
+      ]
+    }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Computer Science",
+    "degreeCode": "CSC",
+    "cohorts": {
+      "2021": ["Normal", "Polytechnic", "Accelerated Bachelor"],
+      "2022": [
+        "Normal",
+        "Polytechnic (PI)",
+        "Polytechnic (PA)",
+        "Accelerated Bachelor"
+      ],
+      "2023": [
+        "Normal",
+        "Polytechnic (PI)",
+        "Polytechnic (PA)",
+        "Accelerated Bachelor",
+        "Accelerated Bachelor"
+      ],
+      "2024": ["Normal", "Polytechnic (PI)", "Polytechnic (PA)"]
+    }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Data Science and Artificial Intelligence",
+    "degreeCode": "DSAI",
+    "cohorts": {
+      "2021": ["Normal"],
+      "2022": ["Normal"],
+      "2023": ["Normal"],
+      "2024": ["Normal"]
+    }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Double Degree in Computer Science and Business",
+    "degreeCode": "BCG",
+    "cohorts": { "2021": ["Normal"], "2023": ["Normal"], "2024": ["Normal"] }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Double Degree in Computer Engineering and Business",
+    "degreeCode": "BCE",
+    "cohorts": {
+      "2021": ["Normal"],
+      "2022": ["Normal"],
+      "2023": ["Normal"],
+      "2024": ["Normal"]
+    }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Double Degree in Computer Science and Economics",
+    "degreeCode": "CSEcons",
+    "cohorts": {
+      "2021": ["Normal (PI)", "Normal (PA)"],
+      "2022": ["Normal (PI)", "Normal (PA)"],
+      "2023": ["Normal (PI)", "Normal (PA)"],
+      "2024": ["Normal (PI)", "Normal (PA)"]
+    }
+  },
+  {
+    "school": "School of Computer Science and Engineering",
+    "degree": "Double Degree in Computer Engineering and Economics",
+    "degreeCode": "CEEcons",
+    "cohorts": {
+      "2021": ["Normal (PI)", "Normal (PA)"],
+      "2022": ["Normal (PI)", "Normal (PA)"],
+      "2023": ["Normal (PI)", "Normal (PA)"],
+      "2024": ["Normal (PI)", "Normal (PA)"]
+    }
+  }
+]

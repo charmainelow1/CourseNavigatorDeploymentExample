@@ -1,0 +1,85 @@
+/* {
+  outline: 1px solid red;
+}*/
+
+html {
+  box-sizing: border-box;
+
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+  *,
+  *::before,
+  *::after {
+    -webkit-box-sizing: inherit;
+    -moz-box-sizing: inherit;
+    box-sizing: inherit;
+  }
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.dark-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 5;
+}
+
+/*color palette*/
+:root {
+  --color-bg: #131316;
+  --color-surface: #1c1c21;
+  --color-hover: #2f3037;
+  --color-text: #F5F5F5;
+  --color-muted: #6a6b70;
+
+  --color-primary: #5390d9;
+  --color-accent: #5e60ce;
+
+  --color-success: #3FB950;
+  --color-warning: #F0883E;
+  --color-error: #FF5555;
+}
+
+.scrollable {
+  overflow-y: auto;
+  width: 100%;
+  background-color: var(--color-bg);
+}
+
+.scrollable::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  padding-left: 15px;
+}
+
+.scrollable::-webkit-scrollbar-track {
+  background: var(--color-bg);
+  border-radius: 10px;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+  background: var(--color-surface);
+  border-radius: 10px;
+}
+
+.scrollable::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hover);
+}
+
+button {
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    border: none;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+}

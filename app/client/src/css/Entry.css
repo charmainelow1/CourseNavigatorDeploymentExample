@@ -1,0 +1,49 @@
+/*.entry {
+    padding-top: 100px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    background-color: var(--color-bg);
+    text-align: center;
+    color: var(--color-text);
+}
+
+.entry h1 {
+    font-size: 70px;
+}
+
+.entry p {
+    font-size: 30px;
+}
+
+.entry button {
+    height: 60px;
+    width: 120px;
+    font-size: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    margin-top: 0;
+}
+
+.entry .sign-up-button {
+    background-color: rgb(54, 63, 60);
+    color: var(--color-text);
+    border: none;
+}
+
+
+.entry .sign-up-button:hover {
+    background-color: var(--color-muted);
+}
+
+.entry .login-button {
+    background-color: rgb(54, 63, 60);
+    color: var(--color-text);
+    border: none;
+}
+
+.entry .login-button:hover {
+    background-color: var(--color-muted);;
+}*/

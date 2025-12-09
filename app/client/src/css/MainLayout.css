@@ -1,0 +1,85 @@
+.App{
+  display: flex;
+  color: var(--color-text);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0; 
+  right: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.NavBar {
+  background-color: var(--color-surface);
+  width: 240px;
+  padding-top: 20px;
+  padding-left: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.NavBar p {
+  color: var(--color-text);
+  margin: 5px;
+  padding-top: 3px;
+  font-weight: normal;
+}
+
+.NavBar .active p {
+  font-weight: bold;
+}
+
+.NavBar .disabled {
+  opacity: 0.6;
+  pointer-events: None;
+}
+
+.NavBar a {
+  text-decoration: none;
+}
+
+.right-content {
+  background-color: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 24px;
+}
+
+.MainContent {
+  background-color: var(--color-bg);
+  flex: 1;
+  position: relative;
+}
+
+.Banner {
+  display: flex;
+  background-color: var(--color-bg);
+  padding-left: 25px;
+  padding-right: 25px;;
+  padding-top: 25px;
+  position: relative;
+  height: 80px;
+}
+
+.Banner h1 {
+  margin: 0;
+}
+
+.sign-out-button {
+    margin: 0;
+    margin-left: auto;
+    background-color: var(--color-bg);
+    font-size: 15px;
+    color: grey;
+}
+
+.sign-out-button:hover {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.incomplete-warning {
+  text-align: center;
+}

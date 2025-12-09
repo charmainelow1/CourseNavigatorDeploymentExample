@@ -1,0 +1,243 @@
+topic,career,skill,skill_id,score
+0,Data Science and Analytics Pipeline Management,python,KS125LS6N7WP4S6SFTCK,15.25
+0,Data Science and Analytics Pipeline Management,gcp,ESC7869CF7378283E0AA,13.0
+0,Data Science and Analytics Pipeline Management,power bi,KS13USA80NE38XJHA2TL,13.0
+0,Data Science and Analytics Pipeline Management,etl,KS122PF6FZS3609GDG0V,9.0
+0,Data Science and Analytics Pipeline Management,big datum,KS1210269P78D7GH8LWY,8.0
+1,Technical Support and Maintenance,dhcp,KS122RM6RTFWYVZQB39Q,4.0
+1,Technical Support and Maintenance,dns,KS1233B5ZM8NXHD4NGQX,3.0
+1,Technical Support and Maintenance,nas,ESCDCFECA9D9CC5AA7A3,3.0
+1,Technical Support and Maintenance,san,KS125BW74QLLYL9MMFR3,3.0
+1,Technical Support and Maintenance,gcp,ESC7869CF7378283E0AA,2.0
+2,Full Stack Development,css,KS121F45VPV8C9W3QFYH,8.0
+2,Full Stack Development,html,KS1200578T5QCYT0Z98G,8.0
+2,Full Stack Development,node js,KS127296VDYS7ZFWVC46,6.0
+2,Full Stack Development,software development,KS120L96KMYTDJ48NRSH,6.0
+2,Full Stack Development,application development,KS120L16S3RLJ82VQ08H,5.0
+3,Cloud Infrastructure and DevOps in AWS and Azure,gcp,ESC7869CF7378283E0AA,15.0
+3,Cloud Infrastructure and DevOps in AWS and Azure,python,KS125LS6N7WP4S6SFTCK,6.5
+3,Cloud Infrastructure and DevOps in AWS and Azure,google cloud,KS7G3YQ62YJG4LX9QFZT,5.0
+3,Cloud Infrastructure and DevOps in AWS and Azure,linux,KS122VT6S2JJ5C5D80NF,5.0
+3,Cloud Infrastructure and DevOps in AWS and Azure,public cloud,KS1286T73SZHGSXG52HC,5.0
+4,Cybersecurity Solutions and Operations,operating system,KS122VW78Q67XR4C3ZDW,1.0
+4,Cybersecurity Solutions and Operations,python,KS125LS6N7WP4S6SFTCK,1.0
+4,Cybersecurity Solutions and Operations,siem,KS440KW75778MHJYNLV4,1.0
+4,Cybersecurity Solutions and Operations,bash,KS120X767ZQ3210N2306,0.75
+4,Cybersecurity Solutions and Operations,powershell,KS127ZK6MBRN29QBC755,0.75
+5,Banking Software Development,agile methodology,KS120B874P2P6BK1MQ0T,5.0
+5,Banking Software Development,control m,ES419C3415E6D056BE2B,4.0
+5,Banking Software Development,api,KS1208P6ZMZ4N872Y7X5,3.0
+5,Banking Software Development,software development,KS120L96KMYTDJ48NRSH,3.0
+5,Banking Software Development,java,KS120076FGP5WGWYMP0F,2.25
+6,Network Engineering and Security Solutions,aci,ESE244DF16CB1994D28C,2.0
+6,Network Engineering and Security Solutions,network automation,ESD5D4847A6949E04CF7,2.0
+6,Network Engineering and Security Solutions,python,KS125LS6N7WP4S6SFTCK,1.25
+6,Network Engineering and Security Solutions,active directory,KS1205G5ZKS8ZZWVPM9Y,1.0
+6,Network Engineering and Security Solutions,ccnp,KS121GX6D48DHXH6SCBC,1.0
+7,Architectural Solutions,cobit,KS1222262SZCF82BDQC3,1.0
+7,Architectural Solutions,development environment,KS122W867PQYM4N75YWR,1.0
+7,Architectural Solutions,enterprise architecture,KS1254R6D2Y03RHKCVHR,1.0
+7,Architectural Solutions,gcp,ESC7869CF7378283E0AA,1.0
+7,Architectural Solutions,on prem,KSRGLA2SD4T20RIP6ORS,1.0
+8,SAP Business Process Consultant,gcp,ESC7869CF7378283E0AA,3.0
+8,SAP Business Process Consultant,cloud technology,KSEO6A04QBOG4I9E79SG,2.0
+8,SAP Business Process Consultant,sap implementation,KS4408L74X1RVGML1STR,2.0
+8,SAP Business Process Consultant,itil certification,KS125FM6FGCWJLY73HDR,1.0
+8,SAP Business Process Consultant,reporting tool,KSPW6SYT2CM7EW9VBP1H,1.0
+9,Business Analysis and Requirements Management,confluence,ES3394E4839769062BF9,1.0
+9,Business Analysis and Requirements Management,data visualization,KS122Q960QYMW3YH0YWF,1.0
+9,Business Analysis and Requirements Management,jira,KS120QQ6ZN003B8B7FK1,1.0
+9,Business Analysis and Requirements Management,microsoft software,KS126JQ6298NYL0M4ZVD,1.0
+9,Business Analysis and Requirements Management,power bi,KS13USA80NE38XJHA2TL,1.0
+10,Quantitative Trading Infrastructure,python,KS125LS6N7WP4S6SFTCK,2.5
+10,Quantitative Trading Infrastructure,c++,KS1219W70LY1GXZDSKW5,2.0
+10,Quantitative Trading Infrastructure,object orient programming,KS1275Z6908VHW76FRXH,2.0
+10,Quantitative Trading Infrastructure,linux,KS122VT6S2JJ5C5D80NF,1.25
+10,Quantitative Trading Infrastructure,programming,KS123655VLGBXHL0VPDW,1.25
+11,Data Science Internship with SAP,microsoft office,KS126HY6YLTB9R7XJC4Z,2.0
+11,Data Science Internship with SAP,power bi,KS13USA80NE38XJHA2TL,2.0
+11,Data Science Internship with SAP,data visualization,KS122Q960QYMW3YH0YWF,1.5
+11,Data Science Internship with SAP,business analytic,KS1218C6MP9RN7WXMM37,1.0
+11,Data Science Internship with SAP,gcp,ESC7869CF7378283E0AA,1.0
+12,Software Development Lifecycle,c #,KS1219N6Z3XQ19V0HSKR,6.0
+12,Software Development Lifecycle,python,KS125LS6N7WP4S6SFTCK,3.0
+12,Software Development Lifecycle,software development,KS120L96KMYTDJ48NRSH,3.0
+12,Software Development Lifecycle,cloud technology,KSEO6A04QBOG4I9E79SG,2.0
+12,Software Development Lifecycle,css,KS121F45VPV8C9W3QFYH,2.0
+13,Test Automation and Planning,api,KS1208P6ZMZ4N872Y7X5,2.0
+13,Test Automation and Planning,agile methodology,KS120B874P2P6BK1MQ0T,1.0
+13,Test Automation and Planning,build tool,KSNMEIW9D72MAT5MH5D8,1.0
+13,Test Automation and Planning,cste,KS122KR6B84P8F6YCG6Q,1.0
+13,Test Automation and Planning,development environment,KS122W867PQYM4N75YWR,1.0
+14,Cloud Infrastructure Support,operating system,KS122VW78Q67XR4C3ZDW,2.0
+14,Cloud Infrastructure Support,application development,KS120L16S3RLJ82VQ08H,1.0
+14,Cloud Infrastructure Support,c,KS1200364C9C1LK3V5Q1,1.0
+14,Cloud Infrastructure Support,cloud technology,KSEO6A04QBOG4I9E79SG,1.0
+14,Cloud Infrastructure Support,data validation,KS122NQ78JV15M7TG886,1.0
+15,Job Requirements and Expertise in Development,c #,KS1219N6Z3XQ19V0HSKR,3.0
+15,Job Requirements and Expertise in Development,database design,KS122QL6NN356RRJT6RV,3.0
+15,Job Requirements and Expertise in Development,object relational mapping,KS1275C6RZRV51F66WMY,3.0
+15,Job Requirements and Expertise in Development,gcp,ESC7869CF7378283E0AA,2.0
+15,Job Requirements and Expertise in Development,crm,ESA07D21A5578570F177,1.0
+16,Technical Support Onboarding Requirements,active directory,KS1205G5ZKS8ZZWVPM9Y,1.0
+16,Technical Support Onboarding Requirements,application server,KS120JX658Y0HKXQLJTB,1.0
+16,Technical Support Onboarding Requirements,java application server,KS7G49Z74K3J4SG9L8S1,1.0
+16,Technical Support Onboarding Requirements,pl sql,KS127HT6PY61NVMR3PWG,1.0
+16,Technical Support Onboarding Requirements,software development,KS120L96KMYTDJ48NRSH,1.0
+17,Cybersecurity Risk Assurance and Certification,analytical skill,ESFA9982A2A945E439CB,2.0
+17,Cybersecurity Risk Assurance and Certification,com,KS7G7K873Z87GNGYHQKB,2.0
+17,Cybersecurity Risk Assurance and Certification,gcp,ESC7869CF7378283E0AA,2.0
+17,Cybersecurity Risk Assurance and Certification,software architecture,KS1283R6BBX34S61XLQS,2.0
+17,Cybersecurity Risk Assurance and Certification,unix shell,KS125WC70B13H7WVH2FC,2.0
+18,Cloud Application Development,application development,KS120L16S3RLJ82VQ08H,7.0
+18,Cloud Application Development,object orient programming,KS1275Z6908VHW76FRXH,5.0
+18,Cloud Application Development,cloud infrastructure,KS1220L60W8P557BJZJS,4.0
+18,Cloud Application Development,google cloud,KS7G3YQ62YJG4LX9QFZT,4.0
+18,Cloud Application Development,project management,KS1267F6MSPN366LX7ST,4.0
+19,Engineering Roles and Responsibilities,object orient programming,KS1275Z6908VHW76FRXH,2.0
+19,Engineering Roles and Responsibilities,python,KS125LS6N7WP4S6SFTCK,1.75
+19,Engineering Roles and Responsibilities,api,KS1208P6ZMZ4N872Y7X5,1.0
+19,Engineering Roles and Responsibilities,asp net,KS120026VL50QFWT2281,1.0
+19,Engineering Roles and Responsibilities,asp net core,ESD3D2440C1EA13521F1,1.0
+20,TikTok Platform Architecture in Computer Science,computer science,KS1226Y6DNDT05G7FJ4J,2.0
+20,TikTok Platform Architecture in Computer Science,android development,ESA4A743B6FDB5B7ACF5,1.0
+20,TikTok Platform Architecture in Computer Science,python,KS125LS6N7WP4S6SFTCK,1.0
+20,TikTok Platform Architecture in Computer Science,software development,KS120L96KMYTDJ48NRSH,1.0
+20,TikTok Platform Architecture in Computer Science,system architecture,KS441536VTGSWK6MDLMT,1.0
+21,Requirements Engineering in Software Development,software development,KS120L96KMYTDJ48NRSH,7.0
+21,Requirements Engineering in Software Development,dao,KS122ND611PVCTTBCSHC,6.0
+21,Requirements Engineering in Software Development,software modernization,KS440QW5VQ41VQKVDDLR,5.0
+21,Requirements Engineering in Software Development,spring boot,ES6D557B9D5BE598FD74,4.0
+21,Requirements Engineering in Software Development,cloud computing,KS1220H6CP1BQGH9STNK,3.0
+22,Cloud Infrastructure Services with Kubernetes,gpu,KS7G1GV6Y0RQG20SC662,4.0
+22,Cloud Infrastructure Services with Kubernetes,experience design,KS123R86H3SBH3T7B3LQ,2.0
+22,Cloud Infrastructure Services with Kubernetes,gcp,ESC7869CF7378283E0AA,2.0
+22,Cloud Infrastructure Services with Kubernetes,system design,KS4415B77WWH2WCSVHCV,2.0
+22,Cloud Infrastructure Services with Kubernetes,kubernetes,KSJF3PBD3995K6E0OF1Z,1.5
+23,Cryptocurrency Trading Platforms,spring framework,KS125HH5XDBPZT3RFGZZ,2.0
+23,Cryptocurrency Trading Platforms,cloud service,ES43DB1E2DEC412F3A26,1.0
+23,Cryptocurrency Trading Platforms,enterprise integration,ESAAF6E616E22B7716D8,1.0
+23,Cryptocurrency Trading Platforms,software design,KS440QQ6NNV7S10DQST6,1.0
+23,Cryptocurrency Trading Platforms,spring cloud,ES4BB8FAD1BBEA92E055,1.0
+24,AWS Infrastructure Services,cloud computing,KS1220H6CP1BQGH9STNK,2.0
+24,AWS Infrastructure Services,it infrastructure,ESDC58629CA141F03F92,2.0
+24,AWS Infrastructure Services,ccna,KS121GS76K4MBHNNMSL4,1.0
+24,AWS Infrastructure Services,ccnp,KS121GX6D48DHXH6SCBC,1.0
+24,AWS Infrastructure Services,comptia linux+,KS125W7686YKTCYJF2W8,1.0
+25,Information Technology Job Requirements,google cloud,KS7G3YQ62YJG4LX9QFZT,2.0
+25,Information Technology Job Requirements,aws lambda,KSE4ME2Z9GRO05SLM3CR,1.0
+25,Information Technology Job Requirements,c #,KS1219N6Z3XQ19V0HSKR,1.0
+25,Information Technology Job Requirements,case,KS1242W68Y5QN3S32W3C,1.0
+25,Information Technology Job Requirements,ccie,KS121GK6SMTDSB2KHC7C,1.0
+26,Technology Consulting and Infrastructure Services,cobit,KS1222262SZCF82BDQC3,2.0
+26,Technology Consulting and Infrastructure Services,development environment,KS122W867PQYM4N75YWR,2.0
+26,Technology Consulting and Infrastructure Services,enterprise architecture,KS1254R6D2Y03RHKCVHR,2.0
+26,Technology Consulting and Infrastructure Services,microsoft 365,ES39A67F403EB3EAAF1A,2.0
+26,Technology Consulting and Infrastructure Services,soa,KS127115XWT6H93XPX4X,2.0
+27,Fintech Entrepreneurship and Salesforce Solutions,node js,KS127296VDYS7ZFWVC46,3.0
+27,Fintech Entrepreneurship and Salesforce Solutions,c #,KS1219N6Z3XQ19V0HSKR,2.0
+27,Fintech Entrepreneurship and Salesforce Solutions,application architecture,KS120KY6S8N6WRLSSZL2,1.0
+27,Fintech Entrepreneurship and Salesforce Solutions,cloud application,KS1220G70HW5N3HHQW5N,1.0
+27,Fintech Entrepreneurship and Salesforce Solutions,data structures,KS122Q26BWQ1PK3Y74C0,1.0
+28,AWS Cloud Services,aws glue,ESBD8E0AF64EAB01791B,1.0
+28,AWS Cloud Services,cloud computing,KS1220H6CP1BQGH9STNK,1.0
+28,AWS Cloud Services,css,KS121F45VPV8C9W3QFYH,1.0
+28,AWS Cloud Services,html,KS1200578T5QCYT0Z98G,1.0
+28,AWS Cloud Services,upskill,ESEE2583C4CF7E349529,0.6383374929428101
+29,Cloud Solutions and Agile Sales Management,agile methodology,KS120B874P2P6BK1MQ0T,1.0
+29,Cloud Solutions and Agile Sales Management,big datum,KS1210269P78D7GH8LWY,1.0
+29,Cloud Solutions and Agile Sales Management,crm,ESA07D21A5578570F177,1.0
+29,Cloud Solutions and Agile Sales Management,development environment,KS122W867PQYM4N75YWR,1.0
+29,Cloud Solutions and Agile Sales Management,etl,KS122PF6FZS3609GDG0V,1.0
+30,AI Software Engineering Experience,gcp,ESC7869CF7378283E0AA,4.0
+30,AI Software Engineering Experience,software development,KS120L96KMYTDJ48NRSH,3.0
+30,AI Software Engineering Experience,big datum,KS1210269P78D7GH8LWY,2.0
+30,AI Software Engineering Experience,cloud service,ES43DB1E2DEC412F3A26,2.0
+30,AI Software Engineering Experience,on prem,KSRGLA2SD4T20RIP6ORS,2.0
+31,Cryptocurrency Exchange on Ethereum,operating system,KS122VW78Q67XR4C3ZDW,2.0
+31,Cryptocurrency Exchange on Ethereum,operation,KS127D361PF0FTXDZ7C4,1.0075488686561584
+31,Cryptocurrency Exchange on Ethereum,access control,KS1203L5ZBS8NR0T5XN2,1.0
+31,Cryptocurrency Exchange on Ethereum,aggregate function,KSF4VDJCC2ZZ9XTSZRRQ,1.0
+31,Cryptocurrency Exchange on Ethereum,api,KS1208P6ZMZ4N872Y7X5,1.0
+32,Digital Asset Trading Systems,gcp,ESC7869CF7378283E0AA,3.0
+32,Digital Asset Trading Systems,c #,KS1219N6Z3XQ19V0HSKR,1.0
+32,Digital Asset Trading Systems,fix,KS123YB6R39YVSFY1SKX,1.0
+32,Digital Asset Trading Systems,google cloud,KS7G3YQ62YJG4LX9QFZT,1.0
+32,Digital Asset Trading Systems,google cloud platform,ESC7869CF7378283E0AA,1.0
+33,Trading Infrastructure and Quantitative Electronic Trading,cloud computing,KS1220H6CP1BQGH9STNK,1.0
+33,Trading Infrastructure and Quantitative Electronic Trading,big data,KS1210269P78D7GH8LWY,0.5
+33,Trading Infrastructure and Quantitative Electronic Trading,python,KS125LS6N7WP4S6SFTCK,0.5
+33,Trading Infrastructure and Quantitative Electronic Trading,airflow,KS120C85ZDRJQ777101W,0.25
+33,Trading Infrastructure and Quantitative Electronic Trading,bash,KS120X767ZQ3210N2306,0.25
+34,Google Cloud Platform Qualifications,c,KS1200364C9C1LK3V5Q1,0.5
+34,Google Cloud Platform Qualifications,java,KS120076FGP5WGWYMP0F,0.25
+34,Google Cloud Platform Qualifications,linux,KS122VT6S2JJ5C5D80NF,0.25
+34,Google Cloud Platform Qualifications,python,KS125LS6N7WP4S6SFTCK,0.25
+34,Google Cloud Platform Qualifications,unix,KS1219S69HLWD9V0GPMS,0.25
+35,Scalable E-commerce Recommendation Systems for TikTok,big datum,KS1210269P78D7GH8LWY,1.0
+35,Scalable E-commerce Recommendation Systems for TikTok,deep learning,KSBZ9LW988KC56I219SP,1.0
+35,Scalable E-commerce Recommendation Systems for TikTok,machine learn,KS1261Z68KSKR1X31KS3,1.0
+35,Scalable E-commerce Recommendation Systems for TikTok,python,KS125LS6N7WP4S6SFTCK,1.0
+35,Scalable E-commerce Recommendation Systems for TikTok,c,KS1200364C9C1LK3V5Q1,0.5
+36,Digital Services in Public Sector ICT and Data Science,gcp,ESC7869CF7378283E0AA,3.0
+36,Digital Services in Public Sector ICT and Data Science,linux distribution,KS125W566GKG5Y997PCP,3.0
+36,Digital Services in Public Sector ICT and Data Science,software engineering,KS440QS66YCBN23Y8K25,2.0
+36,Digital Services in Public Sector ICT and Data Science,c,KS1200364C9C1LK3V5Q1,1.5
+36,Digital Services in Public Sector ICT and Data Science,agile project,ESDA3100E54C874B7AAD,1.0
+37,Career Development and Certifications,html,KS1200578T5QCYT0Z98G,2.0
+37,Career Development and Certifications,alternative fuel,KS120DW72RSHZ5L4TRJX,1.0
+37,Career Development and Certifications,application deployment,ESFD841993BCE5021F3B,1.0
+37,Career Development and Certifications,application development,KS120L16S3RLJ82VQ08H,1.0
+37,Career Development and Certifications,c #,KS1219N6Z3XQ19V0HSKR,1.0
+38,ICT Job Requirements in Computer Science,data pipeline,KSWR4RCZQM7RAQNUFC40,1.0
+38,ICT Job Requirements in Computer Science,c,KS1200364C9C1LK3V5Q1,0.5
+38,ICT Job Requirements in Computer Science,data wrangling,ES688C7DC5E9F6F678E7,0.5
+38,ICT Job Requirements in Computer Science,c++,KS1219W70LY1GXZDSKW5,0.25
+38,ICT Job Requirements in Computer Science,python,KS125LS6N7WP4S6SFTCK,0.25
+39,Data Center Infrastructure,communications networking,ESDAE717E66CA32F23B6,1.0
+39,Data Center Infrastructure,structured cables,KS4410Q6DM7PPR6ZC0P7,1.0
+39,Data Center Infrastructure,communications,KS122556LMQ829GZCCRV,0.5
+39,Data Center Infrastructure,data center,KS122NQ6YXFQ2WCWT11F,0.5
+39,Data Center Infrastructure,lift heavy,KS124NR6NLXHZZBVC4H2,0.5
+40,Singapore Ministry of Defence and CSIT Agency,javascript,KS1200771D9CR9LB4MWW,0.25
+40,Singapore Ministry of Defence and CSIT Agency,optics,KS120QD64Z8Z6TXQF418,0.25
+40,Singapore Ministry of Defence and CSIT Agency,python,KS125LS6N7WP4S6SFTCK,0.25
+40,Singapore Ministry of Defence and CSIT Agency,instruments,KS123FD6BP1YLD3WG9FG,0.16205282509326935
+40,Singapore Ministry of Defence and CSIT Agency,optical transport,KS122ZF6Y96H4QHS4YJX,0.15833333333333333
+41,AI Applications for Software Engineers and Developers,gcp,ESC7869CF7378283E0AA,3.0
+41,AI Applications for Software Engineers and Developers,public cloud,KS1286T73SZHGSXG52HC,2.0
+41,AI Applications for Software Engineers and Developers,system design,KS4415B77WWH2WCSVHCV,2.0
+41,AI Applications for Software Engineers and Developers,c #,KS1219N6Z3XQ19V0HSKR,1.0
+41,AI Applications for Software Engineers and Developers,game engine,KS1246H6VW04XTCBZG2X,1.0
+42,Financial Infrastructure Software,gcp,ESC7869CF7378283E0AA,4.0
+42,Financial Infrastructure Software,jvm,KS125HD5YTJZ8J360S65,2.0
+42,Financial Infrastructure Software,spring boot,ES6D557B9D5BE598FD74,2.0
+42,Financial Infrastructure Software,apache nifi,ES7D9F0BD1CEA39385E3,1.0
+42,Financial Infrastructure Software,data analysis,KS120GV6C72JMSZKMTD7,1.0
+43,Cybersecurity Services,gcp,ESC7869CF7378283E0AA,2.0
+43,Cybersecurity Services,python,KS125LS6N7WP4S6SFTCK,1.25
+43,Cybersecurity Services,agile software development,ES9C0ADA3C9397DD6AED,1.0
+43,Cybersecurity Services,ansible playbook,KS9VH6D1LUQPKAHFBHIF,1.0
+43,Cybersecurity Services,apache kafka,KSN97GEUHPNGNAQFDCGY,1.0
+44,Gaming DevOps Experience Building in Azure,gcp,ESC7869CF7378283E0AA,2.0
+44,Gaming DevOps Experience Building in Azure,application development,KS120L16S3RLJ82VQ08H,1.0
+44,Gaming DevOps Experience Building in Azure,cloud computing,KS1220H6CP1BQGH9STNK,1.0
+44,Gaming DevOps Experience Building in Azure,computing platform,KS120L866C4LTQ8RHV2M,1.0
+44,Gaming DevOps Experience Building in Azure,infrastructure management,KS125536N3GWSZZC3208,1.0
+45,SAP Consulting,microsoft access,KS120016K8T4NSLN5Q6K,1.0
+45,SAP Consulting,sap concur,ESBB25E657EBB510F419,1.0
+45,SAP Consulting,sap fi,KS4408G6MS8XGP5X7126,1.0
+45,SAP Consulting,sap fi co,KS4408G6V8K0Y7ZQ3KLH,1.0
+45,SAP Consulting,report generation,KS4400N754L8TSG8GKX2,0.5
+46,Software Development for TikTok Solutions,operating system,KS122VW78Q67XR4C3ZDW,3.0
+46,Software Development for TikTok Solutions,data structures,KS122Q26BWQ1PK3Y74C0,2.0
+46,Software Development for TikTok Solutions,python,KS125LS6N7WP4S6SFTCK,2.0
+46,Software Development for TikTok Solutions,code review,KS1222G6RD9GBB7Q6FY5,1.0
+46,Software Development for TikTok Solutions,data visualization,KS122Q960QYMW3YH0YWF,1.0
+48,Solution Consultant in Technical Sales,aws certify cloud practitioner,ESCA261D1D1DC8A1623D,1.0
+48,Solution Consultant in Technical Sales,c #,KS1219N6Z3XQ19V0HSKR,1.0
+48,Solution Consultant in Technical Sales,cloud technology,KSEO6A04QBOG4I9E79SG,1.0
+48,Solution Consultant in Technical Sales,microsoft azure,KS120V86MZWV9Z9LKQY3,1.0
+48,Solution Consultant in Technical Sales,microsoft certify azure fundamental,ES24213ADEE82425C6A2,1.0
+49,Security Management Experience,google cloud,KS7G3YQ62YJG4LX9QFZT,2.0
+49,Security Management Experience,alibaba,ESF566A21E110A2D0187,0.5

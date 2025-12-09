@@ -1,0 +1,726 @@
+[
+  {
+    "courseCode": "$courseCode",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Computational thinking\",\n    \"Internal operations of a processor\",\n    \"Socio-ethical issues of computing technology\"\n  ],\n  \"skills\": [\n    \"Deriving simple algorithms\",\n    \"Coding programs to solve basic problems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Solving basic problems in mathematics and science\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC1003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Computational thinking\",\n    \"Analyzing problems\",\n    \"Designing solutions\",\n    \"Expressing solutions for computer execution\",\n    \"Deriving simple algorithms\",\n    \"Basic program constructs\",\n    \"Simple data structures\",\n    \"Internal operations of a processor\"\n  ],\n  \"skills\": [\n    \"Problem analysis\",\n    \"Algorithm derivation\",\n    \"Basic programming\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC1004",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"mathematical concepts related to linear algebra\",\n    \"complex numbers\"\n  ],\n  \"skills\": [\n    \"mathematical skills for applications in computer science and engineering\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"machine learning\",\n    \"computer graphics\",\n    \"data science\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC1005",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Theoretical characteristics of digital circuits\",\n    \"Functions of binary variables\",\n    \"Introductory perspective of digital circuits design\"\n  ],\n  \"skills\": [\n    \"Ability to analyse digital circuits\",\n    \"Ability to design digital circuits\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Relevant for careers in the ICT industry\",\n    \"Applications in digital systems\",\n    \"Applications in computer architecture\",\n    \"Applications in microprocessor based systems design\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1812",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"number theory\",\n    \"logic\",\n    \"combinatorics\",\n    \"graph theory\"\n  ],\n  \"skills\": [\n    \"formal analysis\",\n    \"problem-solving in discrete structures\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "CC0003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"philosophical foundations of ethics\",\n    \"theories of ethics\",\n    \"understanding of ethics across different cultures\",\n    \"concepts of human rights, democracy, freedom of speech, inequality, and sexuality\",\n    \"rights and duties of citizenship\"\n  ],\n  \"skills\": [\n    \"critical assessment of civic institutions\",\n    \"application of ethical theories to real-life scenarios\",\n    \"critical thinking about personal assumptions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"understanding and addressing issues in local and global communities\",\n    \"engaging with civic responsibilities and rights as a citizen\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CC0005",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Concepts of living a good, healthy and flourishing life\",\n    \"Understanding the components of a 'good life'\",\n    \"Factors contributing to overall functioning and wellbeing\",\n    \"The relationship between health (physical, mental, emotional) and wellbeing\"\n  ],\n  \"skills\": [\n    \"Awareness of healthy living practices\",\n    \"Ability to assess personal wellbeing\",\n    \"Collaboration and interaction skills in a multidisciplinary setting\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Improving physical fitness\",\n    \"Building authentic relationships\",\n    \"Making positive changes in the environment\",\n    \"Enhancing overall life satisfaction and success in education\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HW0001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"academic writing\",\n    \"reading skills\",\n    \"evaluating opinions\",\n    \"formulating well-substantiated arguments\"\n  ],\n  \"skills\": [\n    \"critical reading\",\n    \"argument formulation\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"supporting academic writing across disciplines\",\n    \"analyzing current event articles\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC1006",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Computer Hardware Decomposition\",\n    \"Solid-state memory subsystems\",\n    \"Magnetic memory\",\n    \"Input/Output techniques\",\n    \"Central processor unit\",\n    \"Execution of high-level code\",\n    \"Performance quantification and comparison\",\n    \"Computer arithmetic\",\n    \"High-speed computing concepts\"\n  ],\n  \"skills\": [\n    \"Analyzing computer hardware components\",\n    \"Understanding memory subsystems\",\n    \"Implementing I/O techniques\",\n    \"Evaluating CPU performance\",\n    \"Executing high-level code\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Improving computer performance in industry\",\n    \"Designing efficient computer architectures\",\n    \"Enhancing memory subsystem designs\",\n    \"Optimizing input/output systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC1007",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"concepts of data structures\",\n    \"implementations of data structures\",\n    \"applications of data structures\",\n    \"algorithm analysis\",\n    \"algorithm design\"\n  ],\n  \"skills\": [\n    \"building efficient algorithms\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC1008",
+    "inferredSummary": "```json\n{\n    \"knowledge\": [\"C and C++ programming concepts\", \"Programming fundamentals\"],\n    \"skills\": [\"Writing code in C and C++\", \"Debugging programs\", \"Understanding memory management\"],\n    \"technologies\": [\"C programming language\", \"C++ programming language\"],\n    \"applications\": [\"Software development\", \"System programming\", \"Game development\", \"Embedded systems\"]\n}\n```"
+  },
+  {
+    "courseCode": "SC2000",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"probability\",\n    \"statistics\",\n    \"engineering mathematics\"\n  ],\n  \"skills\": [\n    \"foundational mathematics for computer science\",\n    \"application of probability and statistics in engineering\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"foundational knowledge for computer science and engineering degrees\",\n    \"analysis and interpretation of data in engineering contexts\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"object-oriented paradigm\",\n    \"complexity and maintainability issues in software systems\",\n    \"object-oriented mindset\",\n    \"essential object-oriented concepts\",\n    \"encapsulation\",\n    \"separation of design from implementation\",\n    \"inheritance\",\n    \"polymorphism\",\n    \"good design principles for reuse\"\n  ],\n  \"skills\": [\n    \"developing software using object-oriented approach\",\n    \"applying object-oriented concepts in programming\",\n    \"designing software with good design principles\"\n  ],\n  \"technologies\": [\n    \"Java\",\n    \"C++\"\n  ],\n  \"applications\": [\n    \"addressing complexity in software systems\",\n    \"maintaining software systems\",\n    \"reusing software components\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CC0001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Writing as a tool for thinking\",\n    \"Genre conventions specific to disciplines\",\n    \"The process of composition\",\n    \"Audience and purpose in communication\"\n  ],\n  \"skills\": [\n    \"Written communication skills\",\n    \"Oral communication skills\",\n    \"Reading and analyzing texts\",\n    \"Revision and editing skills\",\n    \"Expressing ideas with confidence and clarity\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Effective communication in academic settings\",\n    \"Improving clarity and structure in writing\",\n    \"Transferring communication skills to real-world scenarios\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CC0002",
+    "inferredSummary": "```json\n{\n    \"knowledge\": [\n        \"computational thinking\",\n        \"quantitative reasoning\",\n        \"online threats\",\n        \"ethics\",\n        \"intellectual property rights\",\n        \"cybersecurity\",\n        \"fake news\"\n    ],\n    \"skills\": [\n        \"problem-solving techniques\",\n        \"data analysis\",\n        \"effective presentation\",\n        \"communication skills\",\n        \"collaborative skills in teams\"\n    ],\n    \"technologies\": [\n        \"online tools\"\n    ],\n    \"applications\": [\n        \"analyzing data in various industries\",\n        \"addressing cybersecurity issues\",\n        \"evaluating information in the context of fake news\",\n        \"applying digital skills in the workforce\"\n    ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"algorithm design\",\n    \"analysis techniques in complexity analysis\",\n    \"complexity classes P & NP\",\n    \"greedy heuristic approach\"\n  ],\n  \"skills\": [\n    \"apply and analyze algorithms\",\n    \"design algorithms\",\n    \"solve problems like sorting, shortest-path, minimum spanning tree, optimal sequencing for matrix multiplication, longest common subsequence, string matching\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC2005",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"fundamental concepts of modern operating systems\",\n    \"principles of operating systems\",\n    \"design and implementation of operating system components\"\n  ],\n  \"skills\": [\n    \"understanding of operating systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC2203",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"Automata theory\", \"Computability theory\", \"Complexity theory\"],\n  \"skills\": [\"Analyzing algorithms\", \"Understanding computational limits\", \"Problem-solving in theoretical computer science\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC2006",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Software Engineering Process\",\n    \"Requirements\",\n    \"Software Specifications\",\n    \"Software Design and Construction\",\n    \"Testing and Integration\",\n    \"Software Maintenance\",\n    \"Software Project Management\",\n    \"Software Quality\",\n    \"Dependability and Security\"\n  ],\n  \"skills\": [\n    \"Software Design\",\n    \"Software Construction\",\n    \"Testing\",\n    \"Integration\",\n    \"Project Management\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC2008",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"concepts of computer and communication networks\",\n    \"protocols for Local Area Networks (LANs) and Wide Area Networks (WANs)\",\n    \"fundamentals of the Internet\",\n    \"cloud computing\"\n  ],\n  \"skills\": [\n    \"socket programming\"\n  ],\n  \"technologies\": [\n    \"socket programming\"\n  ],\n  \"applications\": [\n    \"preparation for careers in network management and cloud computing\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CC0007",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"awareness\",\n    \"critical thinking\",\n    \"curiosity\",\n    \"collaboration\",\n    \"analysis of benefits and costs of scientific/technological innovations\",\n    \"perspective-taking on challenges\"\n  ],\n  \"skills\": [\n    \"identifying real-life challenges\",\n    \"proposing solutions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"addressing contemporary and near-future challenges for human communities\",\n    \"evaluating scientific and technological innovations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2207",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Database Management Systems (DBMS)\",\n    \"Entity-Relationship Data Model\",\n    \"Relational Data Model\",\n    \"Functional Dependencies (FD)\",\n    \"Normalization\",\n    \"Relational Algebra\",\n    \"Storage of Relational Data\",\n    \"Indexing Techniques\",\n    \"Query Processing and Optimization\",\n    \"Transaction Management\",\n    \"Concurrency Control\"\n  ],\n  \"skills\": [\n    \"Using Structured Query Language (SQL)\",\n    \"Database design and normalization\",\n    \"Implementing indexing techniques\",\n    \"Query processing and optimization\"\n  ],\n  \"technologies\": [\n    \"Structured Query Language (SQL)\"\n  ],\n  \"applications\": [\n    \"Designing and managing databases in various industries\",\n    \"Optimizing database queries for better performance\",\n    \"Ensuring data integrity and concurrency in database transactions\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CC0006",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Sustainability concepts\",\n    \"Economic discourse\",\n    \"Environmental discourse\",\n    \"Social discourse\",\n    \"Systems thinking approach to sustainability\",\n    \"Resource management\",\n    \"Pollution\",\n    \"Responsible consumption\",\n    \"Climate change\",\n    \"Socio-economic-environmental issues\",\n    \"Critical thinking\",\n    \"Knowledge synthesis\"\n  ],\n  \"skills\": [\n    \"Systematic analysis of sustainability challenges\",\n    \"Critical thinking\",\n    \"Ability to structure and synthesize knowledge\",\n    \"Analytical skills relevant to various disciplines and career paths\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Promoting sustainable choices and actions\",\n    \"Addressing global sustainability challenges\",\n    \"Inspiring and equipping individuals to be agents of change\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ML0004",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Creative and enterprising mindset\",\n    \"Embracing uncertainty and change\",\n    \"Critical thinking skills\",\n    \"Collaborative and adaptable nature\",\n    \"Designing your work life\",\n    \"Exploring career options and possibilities\",\n    \"Understanding values, interests, personality traits, and skills (VIPS)\"\n  ],\n  \"skills\": [\n    \"Enhancing proficiency in relevant and sought-after skills\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Preparing for a rapidly evolving environment\",\n    \"Skills-based hiring and retention in the workforce\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2079",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"guided innovation\",\n    \"multidisciplinary problem solving\",\n    \"working effectively in engineering teams\",\n    \"effective marketing strategies\",\n    \"project management\",\n    \"professional, ethical and moral responsibilities\",\n    \"systems engineering and design\",\n    \"large-scale web systems\",\n    \"embedded systems development\"\n  ],\n  \"skills\": [\n    \"designing multidisciplinary products\",\n    \"developing multidisciplinary products\",\n    \"marketing multidisciplinary products\",\n    \"implementing engineering methodologies and tools\"\n  ],\n  \"technologies\": [\n    \"embedded systems development tools\"\n  ],\n  \"applications\": [\n    \"design and development of real-world multidisciplinary products\",\n    \"considerations for public health and safety\",\n    \"addressing cultural and societal factors\",\n    \"environmental sustainability\",\n    \"sustainable development\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HW0288",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Advanced skills in academic communication\",\n    \"Advanced skills in professional communication\",\n    \"Information literacy\",\n    \"Academic literacy\"\n  ],\n  \"skills\": [\n    \"Searching academic databases\",\n    \"Evaluating sources\",\n    \"Incorporating and citing sources in writing\",\n    \"Writing emails\",\n    \"Participating in meetings\",\n    \"Interacting with clients\",\n    \"Projecting a professional image\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Effective communication in academic settings\",\n    \"Professional communication in workplace environments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3079",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4079",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC3000",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"theory of knowledge based systems\",\n    \"knowledge representation techniques\",\n    \"problem solving in artificial intelligence\"\n  ],\n  \"skills\": [\n    \"building knowledge agent systems\",\n    \"developing intelligent embedded systems\",\n    \"creating intelligent information systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"finance\",\n    \"banking\",\n    \"manufacturing industries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4000",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"basic concepts of machine learning\",\n    \"methodologies for machine learning\",\n    \"Clustering\",\n    \"Dimension Reduction\",\n    \"Classification\",\n    \"Decision Theory\",\n    \"Density Estimation\",\n    \"Classifier Evaluation\"\n  ],\n  \"skills\": [\n    \"implementing clustering algorithms\",\n    \"performing dimension reduction techniques\",\n    \"applying classification methods\",\n    \"evaluating classifier performance\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"data analysis\",\n    \"predictive modeling\",\n    \"pattern recognition\",\n    \"decision-making processes in various industries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"underlying principles of neural networks\",\n    \"architectures of deep neural networks\",\n    \"learning algorithms of deep neural networks\",\n    \"foundational concepts of deep learning\"\n  ],\n  \"skills\": [\n    \"designing neural network architectures\",\n    \"implementing learning algorithms\",\n    \"applying deep learning techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"artificial intelligence\",\n    \"data science\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic concepts of syntax\",\n    \"Semantics\",\n    \"Grammar formalisms\"\n  ],\n  \"skills\": [\n    \"Language modelling\",\n    \"Part-of-speech tagging\",\n    \"Parsing\",\n    \"Semantic analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Machine translation\",\n    \"Information extraction\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"None\"],\n  \"skills\": [\"None\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4061",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Image formation\",\n    \"Image segmentation\",\n    \"Image acquisition\",\n    \"Image representations and organisations\",\n    \"Digital image characterisation\",\n    \"Image enhancement and restoration\",\n    \"Image coding and data compression\",\n    \"Geometry for 3D vision\",\n    \"Pattern recognition using neural networks\",\n    \"Image analysis and understanding\"\n  ],\n  \"skills\": [\n    \"Image processing techniques\",\n    \"Pattern recognition\",\n    \"3D vision geometry applications\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Machine vision applications\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3010",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"foundational knowledge on important security issues\",\n    \"security policies\",\n    \"security models\",\n    \"recognition of security features\",\n    \"discovery of pitfalls in computing systems\"\n  ],\n  \"skills\": [\n    \"ability to recognize security features\",\n    \"ability to discover pitfalls in computing systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4010",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"foundational building block of Cybersecurity and Privacy\",\n    \"security and privacy of data in transit\",\n    \"technical aspects of cryptography\",\n    \"cryptographic algorithms\",\n    \"problems associated with the application of cryptography\",\n    \"operation of various cryptographic mechanisms\",\n    \"fundamentals of symmetric key ciphers\",\n    \"hash functions\",\n    \"public key ciphers\",\n    \"cryptographic standards\",\n    \"guidelines and frameworks from industry and government bodies\"\n  ],\n  \"skills\": [\n    \"understand and develop secure cryptography solutions\",\n    \"hands-on implementation of security mechanisms\"\n  ],\n  \"technologies\": [\n    \"cryptographic libraries\",\n    \"APIs\"\n  ],\n  \"applications\": [\n    \"ensuring security and privacy of digital communication\",\n    \"computation\",\n    \"automation\",\n    \"interaction\",\n    \"transaction\",\n    \"preservation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4011",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Cyber and information security management\",\n    \"Understanding of security problems\",\n    \"Designing solutions that encompass technology, people, processes, and regulations\"\n  ],\n  \"skills\": [\n    \"Identifying security management problems\",\n    \"Designing multi-dimensional security solutions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Careers in IT/ICT industry\",\n    \"Product design and development\",\n    \"Security engineering\",\n    \"Penetration testing\",\n    \"Network/system administration\",\n    \"Executive roles across industries and government\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4012",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"software security attack techniques\",\n    \"secure coding techniques\",\n    \"the impact of security attacks on software components\",\n    \"importance of security in connected application systems\"\n  ],\n  \"skills\": [\n    \"developing secure coding practices\",\n    \"identifying and mitigating software security vulnerabilities\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"becoming IT security experts\",\n    \"professional software development with a focus on security\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4013",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"web application security principles\",\n    \"testing methodologies\",\n    \"threat identification and assessment\",\n    \"vulnerability exploitation\"\n  ],\n  \"skills\": [\n    \"identify and assess threats\",\n    \"mitigate vulnerabilities\",\n    \"exploit vulnerabilities in simulated environments\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"protecting digital infrastructure\",\n    \"cybersecurity roles in organizations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4014",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Malware analysis\",\n    \"Capabilities of malware\",\n    \"Cyber security principles\",\n    \"Identification of security gaps\",\n    \"Prevention of malware spread\"\n  ],\n  \"skills\": [\n    \"Performing triage on malicious software\",\n    \"Using system and network monitoring utilities\",\n    \"Utilizing disassemblers and debuggers\",\n    \"Employing freely available tools for analysis\"\n  ],\n  \"technologies\": [\n    \"Disassembler\",\n    \"Debugger\",\n    \"System monitoring utilities\",\n    \"Network monitoring utilities\"\n  ],\n  \"applications\": [\n    \"Curing current infections in organizations\",\n    \"Preventing malware recurrence\",\n    \"Creating signatures to block malware\",\n    \"Fortifying organizational defenses\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4015",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basics of cyber physical systems\",\n    \"Design principles and methodologies of cyber physical systems\",\n    \"Security challenges for cyber physical systems\",\n    \"Taxonomy of security breaches in cyber physical systems\",\n    \"Attack surfaces in cyber physical systems\",\n    \"Protection and mitigation principles for cyber physical systems\"\n  ],\n  \"skills\": [\n    \"Identifying attack surfaces\",\n    \"Applying techniques to handle security attacks\",\n    \"Key management\",\n    \"Understanding wireless/RFID communication\"\n  ],\n  \"technologies\": [\n    \"Additive manufacturing\",\n    \"Smartcard-based payment systems\",\n    \"Power delivery systems\",\n    \"Drone-based operations\",\n    \"Smart home automation\",\n    \"Automotive systems\",\n    \"Smart grid technology\"\n  ],\n  \"applications\": [\n    \"Identifying and mitigating security risks in various cyber physical systems\",\n    \"Implementing security measures in smart card systems\",\n    \"Enhancing security in automotive and smart grid systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4016",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Concept of Cyber Threat Intelligence\",\n    \"Approach to managing and processing Cyber Threat Intelligence\",\n    \"Techniques for collection and prioritization of assets\",\n    \"Tactical, operational, and strategic-level threat intelligence\"\n  ],\n  \"skills\": [\n    \"Comprehension of cyber threat intelligence\",\n    \"Synthesis of cyber threat intelligence\",\n    \"Leveraging cyber threat intelligence to respond to cyber situations\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Improving response to different cyber situations\",\n    \"Enhancing asset prioritization in cybersecurity\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3020",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Fundamentals of database management systems\",\n    \"Understanding of database business capabilities\",\n    \"Management of large and complex data sets\"\n  ],\n  \"skills\": [\n    \"Developing and designing software systems utilizing databases\",\n    \"Managing data at a large scale\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Offering strategic guidance based on database capabilities\",\n    \"Application in business decision-making\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4020",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"network science\",\n    \"topology and dynamics of complex networks\",\n    \"algorithmic methods\",\n    \"computational methods\",\n    \"statistical methods\",\n    \"network metrics\",\n    \"properties and models of networks\",\n    \"network querying and analytics\",\n    \"network dynamics\"\n  ],\n  \"skills\": [\n    \"analyzing complex systems\",\n    \"applying network metrics\",\n    \"solving real-world problems using network science\"\n  ],\n  \"technologies\": [\n    \"distributed graph engines\"\n  ],\n  \"applications\": [\n    \"communications\",\n    \"biology\",\n    \"sociology\",\n    \"cyber security\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4021",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4022",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"topology and dynamics of complex networks\",\n    \"network metrics, properties, and models\",\n    \"network querying and analytics\",\n    \"network dynamics\",\n    \"emergent network properties\"\n  ],\n  \"skills\": [\n    \"algorithmic methods in network science\",\n    \"computational methods in network science\",\n    \"statistical methods in network science\"\n  ],\n  \"technologies\": [\n    \"distributed graph engines\"\n  ],\n  \"applications\": [\n    \"communications\",\n    \"biology\",\n    \"sociology\",\n    \"cyber security\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4023",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Understanding of big data and current technologies in managing and processing them\",\n    \"Big data 5V's\",\n    \"Memory hierarchy and its relation to big data systems\",\n    \"Distributed storage and computation of big data\",\n    \"Design philosophy of real-world key-value stores\"\n  ],\n  \"skills\": [\n    \"Evaluate issues associated with big data management\",\n    \"Understand how data is stored in a distributed system\",\n    \"Run queries and analytics in parallel\"\n  ],\n  \"technologies\": [\n    \"NoSQL key-value stores\",\n    \"Distributed systems\",\n    \"Cloud computing infrastructure\"\n  ],\n  \"applications\": [\n    \"Building scalable data infrastructures to support real-world applications\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4024",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"principles of data visualisation\",\n    \"design considerations for data visualisation\",\n    \"human visual and psychological characteristics\",\n    \"effective and ethical visuals\",\n    \"techniques for visualising and exploring data\"\n  ],\n  \"skills\": [\n    \"designing data visualisation solutions\",\n    \"presenting data visualisations\",\n    \"interacting with data\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"designing effective data visualisations for different datasets\",\n    \"applying visualisation techniques in various industries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3030",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"application layer protocols\",\n    \"requirements on underlying networks\",\n    \"practical network design methodologies\",\n    \"network management methodologies\",\n    \"multimedia applications\",\n    \"peer-to-peer networking\"\n  ],\n  \"skills\": [\n    \"practical use of networks\",\n    \"construction of networks\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"advanced computer networks career preparation\",\n    \"network design and management in industry\",\n    \"support for multimedia applications\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3040",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Quality Management\",\n    \"Project Management\",\n    \"Configuration Management\",\n    \"Maintenance\",\n    \"Software Engineering Body of Knowledge\"\n  ],\n  \"skills\": [\n    \"Advanced software engineering management\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC3050",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"CPU interfaces\",\n    \"clock\",\n    \"control\",\n    \"data & address bus\",\n    \"System firmware\",\n    \"CPU Architecture\",\n    \"ISA\",\n    \"compiler relationship\",\n    \"control\",\n    \"pipelining\",\n    \"hazards\",\n    \"CISC\",\n    \"RISC\",\n    \"VLIW\",\n    \"issues of ILP\",\n    \"Memory Systems\",\n    \"cache\",\n    \"virtual memory systems\",\n    \"MMU\",\n    \"access methods\",\n    \"reliability\",\n    \"error detection/correction\",\n    \"Performance Enhancements\",\n    \"superscalar\",\n    \"branching issues\",\n    \"multithreading\",\n    \"scalability\",\n    \"co-processors\",\n    \"enhancement units\",\n    \"I/O fundamentals\",\n    \"interrupts\",\n    \"interfacing\",\n    \"buses\",\n    \"protocols\",\n    \"arbitration\",\n    \"Computer Arithmetic\",\n    \"range\",\n    \"precision\",\n    \"real numbers\",\n    \"floating point\",\n    \"conversion\",\n    \"multi-precision arithmetic\",\n    \"multiprocessing architectures\",\n    \"interconnections\",\n    \"shared memory\",\n    \"coherence\",\n    \"memory solutions\",\n    \"low power computing\",\n    \"testing\",\n    \"JTAG\",\n    \"system-on-chip\",\n    \"multi-core implementations\",\n    \"embedded systems issues\",\n    \"comparison of computational on CPU\",\n    \"DSP\",\n    \"FPGA\",\n    \"GPU\"\n  ],\n  \"skills\": [\n    \"Processor system design\",\n    \"Interfacing and communications\",\n    \"Memory systems management\",\n    \"Performance enhancement techniques\",\n    \"Computer arithmetic operations\",\n    \"Multiprocessing architecture implementation\"\n  ],\n  \"technologies\": [\n    \"CPU\",\n    \"DSP\",\n    \"FPGA\",\n    \"GPU\",\n    \"JTAG\",\n    \"system-on-chip\"\n  ],\n  \"applications\": [\n    \"Designing efficient CPU architectures\",\n    \"Implementing memory management systems\",\n    \"Optimizing performance in computing systems\",\n    \"Developing embedded systems\",\n    \"Creating low power computing solutions\",\n    \"Testing and verifying hardware systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3060",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Foundation mathematics for computer graphics\",\n    \"Visual rendering pipeline\",\n    \"Geometric shapes\",\n    \"Transformations and motions\",\n    \"Visual Appearance\",\n    \"Rendering\"\n  ],\n  \"skills\": [\n    \"Modeling in Virtual reality Modelling Language (VRML)\",\n    \"Modeling in Extensible 3D (X3D)\"\n  ],\n  \"technologies\": [\n    \"Virtual reality Modelling Language (VRML)\",\n    \"Extensible 3D (X3D)\"\n  ],\n  \"applications\": [\n    \"Creating visual representations in computer graphics\",\n    \"Developing immersive virtual reality environments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3061",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Usability\",\n    \"Application spaces\",\n    \"Guidelines and principles for text-based interactions\",\n    \"Development processes and assessments\",\n    \"Design Issues\"\n  ],\n  \"skills\": [\n    \"Practical UI development concepts\"\n  ],\n  \"technologies\": [\n    \"Software tools in user interface development\",\n    \"Hardware devices for interaction\"\n  ],\n  \"applications\": [\n    \"User interface development in industry\",\n    \"Enhancing user experience in software applications\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4030",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Wireless technologies\",\n    \"Mobile networks and communications\",\n    \"Wireless voice and data network standards\",\n    \"Wireless personal networks (WPAN)\",\n    \"Wireless local area networks (WLAN)\",\n    \"Wireless wide area networks (WWAN)\"\n  ],\n  \"skills\": [\n    \"Understanding of mobile and wireless communication technologies\",\n    \"Knowledge of Bluetooth, Bluetooth Low Energy, Wifi, cellular telephony, mobile data, 5G, satellite internet, and satellite communications\"\n  ],\n  \"technologies\": [\n    \"Bluetooth\",\n    \"Bluetooth Low Energy\",\n    \"Wifi\",\n    \"Cellular telephony\",\n    \"Mobile data\",\n    \"5G wireless technologies\",\n    \"Satellite internet\",\n    \"Satellite communications\"\n  ],\n  \"applications\": [\n    \"Enhancing personal communications through wireless technologies\",\n    \"Implementing wireless network solutions in industry\",\n    \"Applying knowledge in mobile network design and optimization\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4031",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"None\"],\n  \"skills\": [\"None\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4040",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Key structural components in algorithms\",\n    \"Provably computationally efficient solutions\",\n    \"Intricate, elegant and actionable algorithmic design patterns\",\n    \"Exploiting salient problem features for computation\"\n  ],\n  \"skills\": [\n    \"Identifying key structural components in algorithms\",\n    \"Creating efficient algorithmic solutions\",\n    \"Exploiting problem features in algorithm design\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Roles as an algorithms engineer/developer\",\n    \"Applied researcher in computer technologies\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4050",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Foundational knowledge in parallel computing\",\n    \"Theoretical underpinnings of parallel architectures and algorithms\",\n    \"Parallel computation models and parallelism fundamentals\",\n    \"Investigation into various architectural designs (shared-memory, distributed-memory, data parallel architectures)\",\n    \"Interconnection networks and communication basics\",\n    \"Parallel algorithm design and performance optimization\",\n    \"Emerging parallel computing models (grid, cloud, GPGPU computing)\"\n  ],\n  \"skills\": [\n    \"Crafting and implementing efficient parallel algorithms\",\n    \"Performance optimization and scalability in parallel programming\",\n    \"Practical implementations of parallel computing\"\n  ],\n  \"technologies\": [\n    \"Grid computing\",\n    \"Cloud computing\",\n    \"GPGPU computing\"\n  ],\n  \"applications\": [\n    \"Solving complex computational problems\",\n    \"Advanced research in parallel computing\",\n    \"Professional practice in the field of parallel computing\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4051",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"characteristics of distributed systems\",\n    \"architectural models\",\n    \"fundamental models\",\n    \"interprocess communication\",\n    \"remote method invocation\",\n    \"remote procedure call\",\n    \"name services\",\n    \"CORBA\",\n    \"distributed file systems\",\n    \"peer-to-peer systems\",\n    \"clock synchronization\",\n    \"logical and vector clocks\",\n    \"distributed mutual exclusion\",\n    \"election algorithms\",\n    \"consensus algorithms\",\n    \"replication and fault tolerance\"\n  ],\n  \"skills\": [\n    \"design of distributed systems\",\n    \"interprocess communication implementation\",\n    \"middleware development\",\n    \"distributed algorithms implementation\"\n  ],\n  \"technologies\": [\n    \"CORBA\"\n  ],\n  \"applications\": [\n    \"building scalable systems\",\n    \"implementing reliable file storage solutions\",\n    \"developing distributed applications\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4052",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC4053",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"core technical framework of Blockchain Technology\",\n    \"Cryptocurrencies\",\n    \"distributed systems\",\n    \"consensus protocols\",\n    \"incentive mechanisms\",\n    \"decentralized applications\",\n    \"anonymity issues\",\n    \"security issues\",\n    \"privacy issues\",\n    \"scalability issues\",\n    \"interoperability issues\",\n    \"enterprise platforms\",\n    \"regulatory aspects\"\n  ],\n  \"skills\": [\n    \"understanding of Blockchain technology\",\n    \"ability to analyze consensus protocols\",\n    \"knowledge of incentive mechanisms\",\n    \"development of decentralized applications\"\n  ],\n  \"technologies\": [\n    \"Blockchain\",\n    \"Cryptocurrencies\"\n  ],\n  \"applications\": [\n    \"business use-cases\",\n    \"inclusive decentralization\",\n    \"automation of record-keeping\",\n    \"computation in decentralized environments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4054",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic concepts of system, model, simulation\",\n    \"Types of simulation: Monte Carlo simulation, continuous system simulation, discrete event simulation\",\n    \"Generating random numbers and random variables for simulation study\",\n    \"Analysis of input and output data: MLE, Goodness-of-fit test, confidence interval\",\n    \"Verification and validation concepts and techniques\",\n    \"Queuing models: properties, performance measures and basic formulas\",\n    \"Comparison of alternative designs: paired-t approach, multiple comparison problem\",\n    \"Variance reduction techniques: CRN, AV\"\n  ],\n  \"skills\": [\n    \"Modelling and simulation using Arena\",\n    \"Generating random numbers and random variables\",\n    \"Data analysis techniques for simulation output\",\n    \"Verification and validation of simulation models\",\n    \"Applying queuing models and performance measures\",\n    \"Conducting statistical comparisons of designs\"\n  ],\n  \"technologies\": [\n    \"Arena\"\n  ],\n  \"applications\": [\n    \"Simulation in operations research\",\n    \"Modeling and analyzing systems in industries such as manufacturing, telecommunications, and healthcare\",\n    \"Using simulations to improve decision-making and process optimization\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4060",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Definition of augmented and virtual reality\",\n    \"Human factors and sensory conflict\",\n    \"Generic VR system\",\n    \"3D real-time computer graphics for VR systems\",\n    \"Physically-based simulation\",\n    \"Virtual reality hardware\",\n    \"Virtual reality software\",\n    \"Virtual reality applications\",\n    \"VRML and X3D\",\n    \"Shared virtual spaces\"\n  ],\n  \"skills\": [\n    \"Hands-on experiences with examination problems and model solutions\"\n  ],\n  \"technologies\": [\n    \"VRML\",\n    \"X3D\"\n  ],\n  \"applications\": [\n    \"Applications of virtual reality in various fields\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4242",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"Compiler design principles\", \"Parsing techniques\", \"Syntax analysis\", \"Semantic analysis\", \"Optimization techniques\", \"Code generation\"],\n  \"skills\": [\"Writing a compiler\", \"Implementing parsing algorithms\", \"Optimizing code\", \"Understanding of language syntax and semantics\"],\n  \"technologies\": null,\n  \"applications\": [\"Development of programming languages\", \"Creation of software tools for code analysis\", \"Performance optimization in software applications\"]\n}\n```"
+  },
+  {
+    "courseCode": "SC1013",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic knowledge of optics\",\n    \"Basic knowledge of electrics\",\n    \"Basic knowledge of electronics\",\n    \"Basic knowledge of magnetism\",\n    \"Contribution of physics in computing systems\",\n    \"Interdisciplinary nature of innovative systems\"\n  ],\n  \"skills\": [\n    \"Ability to explain concepts in optics, electrics, electronics, and magnetism\",\n    \"Self-reflection on the importance of physics in computing\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Understanding the role of physics in computing systems\",\n    \"Proposing novel physics-computing systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "EG1001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"history of engineering\",\n    \"engineering ethics and practices\",\n    \"sustainability\",\n    \"engineers' roles and responsibilities towards society\"\n  ],\n  \"skills\": [\n    \"holistic understanding of the role played by engineers\",\n    \"understanding of the impact of engineers in society\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"contributions by engineers towards society in the future\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2107",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Architecture of a microprocessor system\",\n    \"Software development process of a microprocessor based embedded system\",\n    \"Power management\",\n    \"Signal chain handling\",\n    \"Memory interfacing\",\n    \"Finite state machine design\"\n  ],\n  \"skills\": [\n    \"Design and development of software for microprocessor systems\",\n    \"Integration of hardware and software components\",\n    \"Application of design considerations in embedded systems\"\n  ],\n  \"technologies\": [\n    \"Microprocessor based robotic hardware\"\n  ],\n  \"applications\": [\n    \"Embedded system development in various industries\",\n    \"Robotics and automation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2103",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Digital hardware design\",\n    \"Principles of digital logic\",\n    \"Design techniques for advanced systems\",\n    \"Complex circuit design\"\n  ],\n  \"skills\": [\n    \"FPGA technology implementation\",\n    \"Circuit design techniques\",\n    \"Writing in Hardware Description Language\",\n    \"Using software tools for synthesizing logic and connectivity\"\n  ],\n  \"technologies\": [\n    \"Application Specific Gate Array (ASIC)\",\n    \"Field Programmable Gate Array (FPGA)\",\n    \"Hardware Description Language\",\n    \"Software tools for circuit synthesis\"\n  ],\n  \"applications\": [\n    \"Meeting industry expectations in digital system design\",\n    \"Implementing complex circuits in commercial products\",\n    \"Cost-effective design solutions compared to ASIC implementations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC2104",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Operation principles of digital sensors\",\n    \"Control systems design and implementation\",\n    \"Interfacing techniques for data transfer\",\n    \"Digital signal processing algorithms\",\n    \"Basic operation principles of control systems\",\n    \"Feedback control mechanisms using digital controllers\"\n  ],\n  \"skills\": [\n    \"Interfacing sensors with controllers\",\n    \"Data processing using digital signal processing techniques\",\n    \"Implementing feedback control systems\"\n  ],\n  \"technologies\": [\n    \"Digital sensors\",\n    \"Controllers\",\n    \"Digital signal processing algorithms\"\n  ],\n  \"applications\": [\n    \"Control systems in industry\",\n    \"Real-time data processing\",\n    \"Automation and feedback control in various engineering domains\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3102",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic concepts and theory of signal processing systems\",\n    \"Different types of signals and systems\",\n    \"Interrelation and representation of signals and systems using orthogonal components\",\n    \"Fundamentals of signals and linear time invariant (LTI) systems\",\n    \"Fourier transforms\",\n    \"Laplace transforms\",\n    \"Z-transform\"\n  ],\n  \"skills\": [\n    \"Understanding and applying Fourier transforms\",\n    \"Understanding and applying Laplace transforms\",\n    \"Understanding and applying Z-transform\",\n    \"Analyzing and describing signals and LTI systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Engineering systems in diverse areas\",\n    \"Advanced level courses on systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3103",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"the process of developing multitasking programs for embedded systems\",\n    \"features of RTOS\",\n    \"performance metrics of RTOS\",\n    \"programming techniques used in Linux based systems\"\n  ],\n  \"skills\": [\n    \"developing multitasking programs\",\n    \"using toolchain (GCC, Makefile, Linker Script)\",\n    \"concurrent programming techniques (IPC, multitasking, multithreading)\",\n    \"kernel modules development\",\n    \"booting process of embedded systems\"\n  ],\n  \"technologies\": [\n    \"GCC\",\n    \"Makefile\",\n    \"Linker Script\",\n    \"Linux\"\n  ],\n  \"applications\": [\n    \"development of programs for OS based embedded systems\",\n    \"applications in handphones\",\n    \"applications in automotive systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3920",
+    "inferredSummary": "```json\n{\"knowledge\": [], \"skills\": [], \"technologies\": null, \"applications\": null}\n```"
+  },
+  {
+    "courseCode": "SC4172",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Techniques to implement machine learning on resource constrained devices\",\n    \"Deep learning based applications\",\n    \"On-device data analytics\",\n    \"Machine learning inference on microcontrollers\",\n    \"Performance optimization for latency, energy, and code size\"\n  ],\n  \"skills\": [\n    \"Developing deep learning applications using TensorFlow Lite for microcontrollers\",\n    \"Optimizing performance parameters for smart IoT devices\"\n  ],\n  \"technologies\": [\n    \"TensorFlow Lite\",\n    \"Microcontrollers\"\n  ],\n  \"applications\": [\n    \"Smart IoT devices\",\n    \"Edge computing\",\n    \"On-device ML inference\",\n    \"Real-time data processing\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1805",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"calculus of one variable\",\n    \"subject knowledge\",\n    \"logical reasoning\",\n    \"analytical skills\"\n  ],\n  \"skills\": [\n    \"apply calculus concepts\",\n    \"solve problems encountered in science\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"solving scientific problems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH2500",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"fundamental concepts in probability\",\n    \"random variables\",\n    \"independence\",\n    \"basic probability distributions\",\n    \"confidence intervals\"\n  ],\n  \"skills\": [\n    \"None\"\n  ],\n  \"technologies\": [\n    \"None\"\n  ],\n  \"applications\": [\n    \"None\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH2802",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"mathematical concepts related to vector spaces\",\n    \"linear algebra\",\n    \"mathematical principles in Physical and Computing Science\"\n  ],\n  \"skills\": [\n    \"thinking skills\",\n    \"reasoning skills\",\n    \"communication skills\",\n    \"modelling skills\",\n    \"problem-solving skills\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"apply mathematical principles in Physical and Computing Science courses\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC3021",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH3500",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"parameter estimation\",\n    \"hypothesis testing\",\n    \"random samples\",\n    \"sample mean\",\n    \"sample variance\",\n    \"distributions derived from the normal distribution\",\n    \"central limit theorem\",\n    \"quality criteria for parameter estimators\",\n    \"construction of good estimators\",\n    \"method of moments\",\n    \"maximum likelihood method\",\n    \"asymptotic properties of estimators\",\n    \"Cramer-Rao bound\",\n    \"efficient estimators\",\n    \"confidence intervals for estimators\",\n    \"Fisher-type tests\",\n    \"Neyman-Pearson tests\",\n    \"Neyman-Pearson Lemma\"\n  ],\n  \"skills\": [\n    \"estimating parameters\",\n    \"conducting hypothesis tests\",\n    \"calculating sample mean and sample variance\",\n    \"applying the central limit theorem\",\n    \"constructing good estimators\",\n    \"using method of moments and maximum likelihood method\",\n    \"understanding asymptotic properties of estimators\",\n    \"constructing confidence intervals\",\n    \"performing Neyman-Pearson tests\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"real life applications of statistics\",\n    \"further courses in the curriculum of the statistics track\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3511",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"basic concepts for data analysis\",\n    \"data patterns\",\n    \"information perception\",\n    \"enhancing knowledge\"\n  ],\n  \"skills\": [\n    \"plotting\",\n    \"summarising\",\n    \"making inferences\",\n    \"presenting various types of data\"\n  ],\n  \"technologies\": [\n    \"R programming language\"\n  ],\n  \"applications\": [\n    \"making scientific decisions in business\",\n    \"enhancing effective operation in business\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HW0218",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"effective skills and strategies for written and oral communication\",\n    \"basic micro skills in scientific communication\",\n    \"searching academic databases\",\n    \"critically reading scientific texts\",\n    \"citing from sources\",\n    \"composing scientific arguments\",\n    \"making effective presentations\",\n    \"conventions of scientific texts\",\n    \"annotated bibliographies\",\n    \"proposals\",\n    \"informative, evaluative, and persuasive writing skills\"\n  ],\n  \"skills\": [\n    \"searching academic databases\",\n    \"critically reading scientific texts\",\n    \"citing from sources\",\n    \"composing scientific arguments\",\n    \"making effective presentations\",\n    \"providing feedback to peers\",\n    \"group discussions\",\n    \"in-class presentations\",\n    \"poster presentations\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"enhanced communication of scientific ideas in writing and speech\",\n    \"effective presentations to the scientific community\",\n    \"authentic communication experience in academic and public settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH2100",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Limits\",\n    \"Continuity\",\n    \"Derivatives of real-valued and vector-valued functions\",\n    \"Integrals of real-valued and vector-valued functions\",\n    \"Functions of several real variables\",\n    \"Geometry\",\n    \"Linear algebra\"\n  ],\n  \"skills\": [\n    \"Applying calculus concepts in higher dimensions\",\n    \"Problem-solving using calculus techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Essential techniques for financial analysts\",\n    \"Applications in engineering\",\n    \"Further study in mathematics\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SD3920",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC1015",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Core principles of Data Science\",\n    \"Fundamentals of Artificial Intelligence\",\n    \"State space representation\",\n    \"Uninformed search\",\n    \"Reinforcement learning\",\n    \"Ethical issues in Data Science and Artificial Intelligence\",\n    \"Cutting-edge applications related to Big Data, Neural Networks and Deep Learning\"\n  ],\n  \"skills\": [\n    \"Data handling\",\n    \"Exploratory data analysis\",\n    \"Data visualization\",\n    \"Data-based inference\",\n    \"Data-focussed communication\",\n    \"Hands-on computational techniques\"\n  ],\n  \"technologies\": [\n    \"Python\"\n  ],\n  \"applications\": [\n    \"Making data-driven decisions in various fields of study\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4025",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"life-cycle of typical data products\",\n    \"data acquisition, wrangling and storage\",\n    \"testing, validation, and refinement\",\n    \"exploratory analysis\",\n    \"issues of visualization and presentation\",\n    \"application of machine learning techniques for decision support, anomaly detection and recommendation systems\",\n    \"handling various kinds of data (natural language data, datetime and timeseries, geoseries, graph data)\",\n    \"fundamental principles of data products\"\n  ],\n  \"skills\": [\n    \"deconstructing individual components of data products\",\n    \"utilizing statistical tools and algorithms\",\n    \"building data products using data science techniques\",\n    \"conducting hands-on examples and exercises\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"development of data-driven products\",\n    \"facilitating end goals through data\",\n    \"real-life application of machine learning in decision support and recommendations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3510",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"regression models\",\n    \"relationship among variables\",\n    \"linear regression models\"\n  ],\n  \"skills\": [\n    \"building regression models for real data\",\n    \"rigorous approach to regression models\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"business\",\n    \"administration\",\n    \"economics\",\n    \"engineering\",\n    \"social sciences\",\n    \"health sciences\",\n    \"biological sciences\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3701",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"theory of mathematical optimization\",\n    \"techniques of analysing and solving optimization models\",\n    \"foundations for understanding complex optimization models\"\n  ],\n  \"skills\": [\n    \"analysing optimization models\",\n    \"solving simple optimization models\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"applications to various disciplines in mathematical optimization and operations research\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4500",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Fundamental models in time series analysis\",\n    \"Trend fitting\",\n    \"Autoregressive models\",\n    \"Moving average models\",\n    \"Spectral analysis\",\n    \"Seasonality\",\n    \"Forecasting\",\n    \"Estimation\"\n  ],\n  \"skills\": [\n    \"Building time series models\",\n    \"Analyzing real data sets using computer packages\"\n  ],\n  \"technologies\": [\n    \"Computer package for data analysis\"\n  ],\n  \"applications\": [\n    \"Applications in economics\",\n    \"Applications in engineering\",\n    \"Applications in finance\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4501",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Multivariate statistical analysis\",\n    \"Distribution theory\",\n    \"Multivariate normal distribution\",\n    \"Hotelling's T2 distribution\",\n    \"Wishart distribution\",\n    \"Inference on mean and covariance\",\n    \"Principal components\",\n    \"Canonical correlation\",\n    \"Factor analysis\",\n    \"Discrimination and classification\"\n  ],\n  \"skills\": [\n    \"Data analysis techniques\",\n    \"Principal component analysis\",\n    \"Discriminant analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Being a data analyst\",\n    \"Applying statistical methods in industry\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4511",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Probability Sampling\",\n    \"Types of Probability Samples\",\n    \"Simple Random Sampling\",\n    \"Estimation of Population Mean, Proportion and Total\",\n    \"Sample Size Estimation\",\n    \"Systematic Sampling\",\n    \"Stratified Sampling\",\n    \"Theory of Stratified Sampling\",\n    \"Sampling Weights\",\n    \"Allocating Observations to Strata\",\n    \"Defining Strata\",\n    \"Post-stratification\",\n    \"Ratio Estimation\",\n    \"Regression Estimation\",\n    \"Relative Efficiency of Estimators\",\n    \"Cluster Sampling\",\n    \"One-Stage and Two-Stage Cluster Samplings\",\n    \"Sampling with Unequal Probabilities\",\n    \"Nonresponse effects and methods\"\n  ],\n  \"skills\": [\n    \"Estimating population parameters\",\n    \"Sample size estimation\",\n    \"Applying different sampling techniques\",\n    \"Weighting methods for nonresponse\",\n    \"Imputation techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Market research\",\n    \"Public opinion polling\",\n    \"Social science research\",\n    \"Healthcare studies\",\n    \"Quality control in manufacturing\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4513",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Statistical methods for time-to-event data\",\n    \"Survival function\",\n    \"Hazard function\",\n    \"Fundamentals in survival analysis\",\n    \"Statistical principles\",\n    \"Nonparametric and parametric inference\"\n  ],\n  \"skills\": [\n    \"Data analysis\",\n    \"Making inferences using survival analysis techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Real-life applications in fields that utilize time-to-event data\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4515",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"Bayesian statistics\"],\n  \"skills\": [\"Statistical analysis\", \"Data interpretation\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH4516",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"None\"],\n  \"skills\": [\"None\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH4517",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"geometric data analysis\",\n    \"topological data analysis\",\n    \"machine learning models\",\n    \"topological data analysis models\",\n    \"simplicial complex\",\n    \"nerve theorem\",\n    \"homology\",\n    \"cohomology\",\n    \"filtration\",\n    \"persistent homology\",\n    \"Morse theory\",\n    \"Hodge-Laplacian\",\n    \"Reeb graph\",\n    \"geometric data analysis models\",\n    \"multidimensional scaling\",\n    \"isomap\",\n    \"diffusion map\",\n    \"spectral graph\",\n    \"manifold learning\",\n    \"differential forms\",\n    \"geometry and topology based learning\",\n    \"data representation\",\n    \"feature engineering\",\n    \"molecular/chemical descriptors\",\n    \"graph neural network\"\n  ],\n  \"skills\": [\n    \"geometric modeling\",\n    \"topological modeling\",\n    \"analysis of physical data\",\n    \"analysis of chemical data\",\n    \"analysis of biological data\"\n  ],\n  \"technologies\": [\n    \"graph neural network\"\n  ],\n  \"applications\": [\n    \"nature data analysis\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4518",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"standard and advanced simulation techniques\",\n    \"applications in finance\",\n    \"derivatives pricing\",\n    \"risk management\",\n    \"modelling and simulating time series data\",\n    \"quantitative finance problems\",\n    \"random numbers and random variables\",\n    \"Brownian motion and other diffusion processes\",\n    \"variance reduction techniques\",\n    \"futures, options, and other derivatives\",\n    \"pricing exotic options with simulations\",\n    \"estimating sensitivities of derivatives with simulations\"\n  ],\n  \"skills\": [\n    \"modelling time series data\",\n    \"simulating time series data\",\n    \"generating random numbers\",\n    \"generating random variables\",\n    \"generating Brownian motion\",\n    \"applying variance reduction techniques\",\n    \"pricing derivatives with simulations\",\n    \"estimating sensitivities of derivatives\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"quantitative finance problems\",\n    \"risk management in finance\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CS4022",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Analyzing unstructured data\",\n    \"Text mining techniques\"\n  ],\n  \"skills\": [\n    \"Hands-on exercises in text mining techniques and tools\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Real-world usages of text mining techniques\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CS4031",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"None\"],\n  \"skills\": [\"None\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AB1202",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"concepts of statistical inferences\",\n    \"probability models\",\n    \"basic theories in statistical inferences\",\n    \"regression analysis\",\n    \"simulation analysis\"\n  ],\n  \"skills\": [\n    \"programming skills in the R environment\",\n    \"basic statistical analyses\"\n  ],\n  \"technologies\": [\n    \"R\"\n  ],\n  \"applications\": [\n    \"inferring unknowns under uncertainty\",\n    \"data analysis in various industries\",\n    \"statistical modeling and simulation tasks\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1301",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Legal methodology\",\n    \"Main principles of law relating to business transactions\",\n    \"Formation of contracts\",\n    \"Terms of a contract\",\n    \"Breach and termination of a contract\",\n    \"Law of agency\",\n    \"Business organisations\",\n    \"Torts\",\n    \"Interrelation between commercial law and business practices\",\n    \"Legal issues impacting businesses\"\n  ],\n  \"skills\": [\n    \"Navigating the legal aspects of business\",\n    \"Understanding contractual terms and conditions\",\n    \"Identifying and addressing breaches of contract\",\n    \"Applying legal principles to business scenarios\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Shaping modern commerce and industry\",\n    \"Informing business practices\",\n    \"Addressing legal issues in business operations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AD1102",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Introductory accounting knowledge\",\n    \"Understanding financial statement information\",\n    \"Impact of accounting choices on financial statements\",\n    \"Incentives created by contracts based on accounting numbers\",\n    \"Accounting methods and their selection by managers\"\n  ],\n  \"skills\": [\n    \"Preparing a basic set of financial statements\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Making economic decisions from a user perspective (investors and creditors)\",\n    \"Foundation for further studies in areas requiring accounting knowledge\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1601",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Organizational behavior theories and concepts\",\n    \"Cognitive sciences insights\",\n    \"Artificial intelligence insights\",\n    \"Neuroscience insights\"\n  ],\n  \"skills\": [\n    \"Understanding and predicting behaviors\",\n    \"Influencing behaviors\",\n    \"Collaborative learning\"\n  ],\n  \"technologies\": [\n    \"AI\",\n    \"Machine learning\",\n    \"Social media\",\n    \"Visualization techniques\",\n    \"Social robots\"\n  ],\n  \"applications\": [\n    \"Improving attitudes and behaviors of organizational members\",\n    \"Making sense of human behaviors in organizations\",\n    \"Understanding human-robot interactions at work\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [],\n  \"skills\": [],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AB0602",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Communication Theory\",\n    \"Communication Strategies\",\n    \"Communication Skills\",\n    \"Principled Negotiation\"\n  ],\n  \"skills\": [\n    \"Crafting effective written documents\",\n    \"Giving constructive feedback\",\n    \"Creating and delivering persuasive business presentations\",\n    \"Effective Small Group Communication\",\n    \"Enhancing Executive Presence\",\n    \"Negotiation skills through simulations\"\n  ],\n  \"technologies\": [\n    \"Social media\"\n  ],\n  \"applications\": [\n    \"Workplace effectiveness\",\n    \"Collaborative work\",\n    \"Team building\",\n    \"Online communication\",\n    \"Personal branding\",\n    \"Formal and spontaneous communication in professional settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB2008",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"self-understanding\",\n    \"strength identification\",\n    \"career aspiration planning\",\n    \"understanding of diverse industries\",\n    \"market requirements\",\n    \"current and future job trends\"\n  ],\n  \"skills\": [\n    \"standing out on LinkedIn\",\n    \"building a personal brand\",\n    \"networking skills\",\n    \"engaging employers\",\n    \"securing internships\",\n    \"job opportunity engagement\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"career development\",\n    \"job market navigation\",\n    \"networking in business community\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BC2402",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"design of databases\",\n    \"data management\",\n    \"business analytics\",\n    \"problem solving\",\n    \"decision-making\",\n    \"business process analysis\",\n    \"data requirements identification\",\n    \"information system development\"\n  ],\n  \"skills\": [\n    \"design competencies\",\n    \"development competencies\",\n    \"implementing database solutions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"supporting business processes\",\n    \"gathering information for business analytics\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BC2406",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"data exploration\",\n    \"visualization\",\n    \"communication\",\n    \"analyzing large quantities of data\",\n    \"discovering meaningful patterns\",\n    \"extracting useful insights\",\n    \"supporting decision-making\"\n  ],\n  \"skills\": [\n    \"using open source R software\",\n    \"applying analytics techniques\"\n  ],\n  \"technologies\": [\n    \"R software\"\n  ],\n  \"applications\": [\n    \"extracting insights from large volumes of data in organizations\",\n    \"supporting decision-making in various industries\",\n    \"exploiting opportunities in the job market for analytics and data science professionals\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1201",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"financial principles\",\n    \"financial concepts\",\n    \"analytical tools\"\n  ],\n  \"skills\": [\n    \"financial analysis\",\n    \"understanding of finance\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"foundation for advanced courses in finance\",\n    \"preparation for careers in banking and finance\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BC2407",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Advanced Analytics techniques\",\n    \"Strengths and weaknesses of standard models\",\n    \"Complex realistic situations in analytics\"\n  ],\n  \"skills\": [\n    \"Extracting deeper insights from data\",\n    \"Overcoming weaknesses in various scenarios\",\n    \"Using R and SAS for model development\"\n  ],\n  \"technologies\": [\n    \"R software\",\n    \"SAS software\"\n  ],\n  \"applications\": [\n    \"Used in Banks\",\n    \"Used in Pharmaceuticals\",\n    \"Used in MNCs\",\n    \"Used in government agencies\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1501",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"basic principles of marketing\",\n    \"understanding of marketing in relation to other disciplines\"\n  ],\n  \"skills\": [\n    \"develop customer-driven strategies\",\n    \"manage the marketing process\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"developing successful and sustainable business enterprises\",\n    \"taking advantage of potential market opportunities\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AD2102",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Strategic nature and relevance of managerial accounting\",\n    \"Problem-solving and decision-making skills\",\n    \"Essential managerial accounting tools and techniques\",\n    \"Managerial accounting information for planning and control\",\n    \"Support for effective economic decisions\",\n    \"Conceptual and technical knowledge in managerial accounting\",\n    \"How managerial accounting information supports organizational planning and control\",\n    \"Day-to-day decision making\"\n  ],\n  \"skills\": [\n    \"Analytical skills for problem solving\",\n    \"Managerial skills for decision making\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Integration of theories to business practice\",\n    \"Application of managerial accounting information in real-life scenarios\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB3602",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"sources of superior firm performance\",\n    \"conceptual frameworks\",\n    \"analysis of external and internal environments\",\n    \"formulation of strategies\",\n    \"corporate governance\",\n    \"sustainable competitive advantages\",\n    \"strategic perspective on business issues\"\n  ],\n  \"skills\": [\n    \"critical analysis of business issues\",\n    \"strategic analysis\",\n    \"evaluation of firm performance\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"application of strategic management concepts in business\",\n    \"real-world strategy formulation and evaluation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE5091",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Demand and supply\",\n    \"Marginal reasoning\",\n    \"Profit maximization\",\n    \"Market structure\",\n    \"Externality\",\n    \"Macroeconomics\",\n    \"Keynesian Cross Model\",\n    \"Money, banking and financial institutions\",\n    \"Aggregate demand and aggregate supply\",\n    \"Open economy\",\n    \"International trade\"\n  ],\n  \"skills\": [\n    \"Analytical skills in economic reasoning\",\n    \"Application of economic models\",\n    \"Understanding of market dynamics\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Economic analysis in business decision-making\",\n    \"Policy formulation and evaluation\",\n    \"Understanding global trade and finance\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE1001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Fundamental microeconomic principles\",\n    \"Behavioral economics\",\n    \"Theory of individual decision-making in consumption, risk, and labor\",\n    \"Theory of firms making production decisions\",\n    \"Market structures and price discrimination\",\n    \"Strategic interactions between firms\"\n  ],\n  \"skills\": [\n    \"Analytical reasoning in economic contexts\",\n    \"Application of microeconomic concepts to real-world scenarios\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Improving public policy processes\",\n    \"Understanding citizen behavior in Singapore\",\n    \"Addressing current everyday economic concerns in Singapore\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE1002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Structure and functioning of the economy\",\n    \"Principles of macroeconomics\"\n  ],\n  \"skills\": [\n    \"Foundation for further study in economics\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HE2001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Decision process of economic agents\",\n    \"Analysis of price and income changes in the market\",\n    \"Individual decision-making regarding time, risk, and uncertainty\",\n    \"Welfare effects of outcomes in markets and society\",\n    \"Measures of welfare and criteria for efficiency\",\n    \"Socially optimal outcomes in perfectly competitive markets\"\n  ],\n  \"skills\": [\n    \"Analyzing market behaviors\",\n    \"Evaluating welfare implications of market outcomes\",\n    \"Making informed choices regarding economic decisions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Understanding market dynamics\",\n    \"Policy-making related to economic welfare\",\n    \"Business strategy development considering market conditions\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE3001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"game theory\",\n    \"strategic interactions\",\n    \"market frictions\",\n    \"sub-optimal outcomes\",\n    \"asymmetric information\",\n    \"externalities\",\n    \"common access\",\n    \"behavioural economics\",\n    \"social and psychological elements in economics\"\n  ],\n  \"skills\": [\n    \"analysing strategic interactions\",\n    \"applying game theory to economic contexts\",\n    \"identifying market frictions\",\n    \"developing solutions for sub-optimal outcomes\",\n    \"integrating behavioural economics into traditional economic analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"decision making in firms and individuals\",\n    \"understanding efficient outcomes in various market conditions\",\n    \"addressing market inefficiencies\",\n    \"implementing solutions for economic issues in real-world scenarios\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE2002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"modern developments in macroeconomic theory\",\n    \"macroeconomic challenges of today\"\n  ],\n  \"skills\": [\n    \"enhanced understanding of macroeconomic concepts\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH1820",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Probability\",\n    \"Statistical inference\",\n    \"Basic ideas and methodologies in probability and statistics\",\n    \"Relevant statistical concepts for economics\"\n  ],\n  \"skills\": [\n    \"Understanding of statistical methods\",\n    \"Application of probability in economics\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Preparation for higher level applied and theoretical econometric courses\",\n    \"Use of statistical methods in economic analysis\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE2003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Different estimations of econometric models\",\n    \"Testing econometric models\",\n    \"Applications of econometric models\",\n    \"Simple Linear Regression Model\",\n    \"Generalized Linear Regression Models\",\n    \"Dummy variable models\",\n    \"Dynamic models\",\n    \"Introductory time series models\"\n  ],\n  \"skills\": [\n    \"Applying econometric models\",\n    \"Conducting tests on econometric models\",\n    \"Interpreting results from regression analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Analyzing economic data\",\n    \"Making informed decisions based on econometric analysis\",\n    \"Forecasting economic trends using time series models\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE3002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"the pattern of economic growth\",\n    \"development over time and across countries\",\n    \"theoretical tools to understand economic models\",\n    \"seminal works in economic literature\",\n    \"empirical patterns in economics\"\n  ],\n  \"skills\": [\n    \"analysis of economic growth patterns\",\n    \"application of theoretical economic models\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"understanding economic policies\",\n    \"informing economic development strategies\",\n    \"analyzing economic performance across different countries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HE3003",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"misspecification analysis\",\n    \"maximum likelihood estimation\",\n    \"instrumental variable estimation\",\n    \"univariate time series analysis\",\n    \"autoregressive distributed lag models\"\n  ],\n  \"skills\": [\n    \"estimation techniques\",\n    \"time series analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "SC3026",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"None\"],\n  \"skills\": [\"None\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "BF2219",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"basic understanding of investments\",\n    \"portfolio analysis\",\n    \"investment decisions\",\n    \"portfolio management\",\n    \"analysis of various investment vehicles\",\n    \"allocation of assets\",\n    \"modern portfolio theory\",\n    \"valuation\",\n    \"portfolio construction and evaluation techniques\"\n  ],\n  \"skills\": [\n    \"conduct portfolio analysis\",\n    \"make investment decisions\",\n    \"manage portfolios\",\n    \"apply investment techniques using Excel\"\n  ],\n  \"technologies\": [\n    \"Excel\"\n  ],\n  \"applications\": [\n    \"investment decision making in finance\",\n    \"portfolio management in investment firms\",\n    \"asset allocation strategies\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BE2602",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Management principles\",\n    \"Basic concepts and processes of management\",\n    \"Roles and processes of planning, leading, organizing, and controlling\",\n    \"Strategic vision and setting objectives\",\n    \"Competitive advantage and PESTLE factors\"\n  ],\n  \"skills\": [\n    \"Developing short and long-range plans\",\n    \"Analyzing, evaluating, and addressing management issues\",\n    \"Applying conceptual tools and techniques in management\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Managing an organization\",\n    \"Strategic planning in a competitive environment\",\n    \"Developing organizational goals\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BM2509",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"key consumer behavior concepts\",\n    \"psychology of how consumers think, feel, reason, and choose between different alternatives\",\n    \"influence of social and cultural environments on consumer behavior\",\n    \"relevance of consumer behavior for marketers and policymakers\"\n  ],\n  \"skills\": [\n    \"discover insights\",\n    \"evaluate and design effective marketing decisions\",\n    \"develop marketing campaigns/strategies\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"applying consumer insights to marketing decisions\",\n    \"designing effective marketing campaigns for target segments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BE1402",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Issues and methodologies for ensuring competitiveness in operations\",\n    \"Analytics-based process management viewpoint\",\n    \"Tradeoffs for designing, managing, and improving operations and processes\",\n    \"Strategic and tactical issues in operations\"\n  ],\n  \"skills\": [\n    \"Understanding operations management\",\n    \"Analyzing key tradeoffs in operations and processes\",\n    \"Applying process management concepts in manufacturing and service industries\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Managing operations in various business functions\",\n    \"Interface operations with marketing, finance, accounting, human resources, and information technology\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF2226",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Foundational skills for negotiating ocean freight transportation\",\n    \"Understanding of how ocean freight transportation works\",\n    \"Intricacies behind ocean freight contract negotiations\",\n    \"Impact of contract negotiations on profits and losses in international commodity trading\"\n  ],\n  \"skills\": [\n    \"Negotiation skills for ocean freight contracts\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Application of negotiation skills in international commodity trading\",\n    \"Understanding the financial implications of freight contracts in business\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF2227",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"understanding of commodities markets\",\n    \"fundamental concepts and terminology related to commodity production\",\n    \"transportation, economics and marketing of commodities\",\n    \"sustainability challenges\",\n    \"legal aspects of commodities\"\n  ],\n  \"skills\": [\n    \"understanding trading technology trends and innovation\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "BF3214",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"global commodity market conventions\",\n    \"supply chains\",\n    \"risk management\",\n    \"investment techniques\",\n    \"key industry participants and their role across the commodity supply chain\",\n    \"market conventions\",\n    \"terminology\",\n    \"best practices in risk management\"\n  ],\n  \"skills\": [\n    \"analyzing global commodity markets\",\n    \"applying risk management techniques\",\n    \"understanding investment strategies in commodities\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"careers in global commodities markets\",\n    \"investment decision-making in commodities\",\n    \"risk assessment in trading\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF2302",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"key income tax concepts\",\n    \"principles of international taxation\",\n    \"legal concepts of international trade law\",\n    \"international tax implications of trading commodities\",\n    \"interpretation and application of tax treaties\",\n    \"recent international tax developments\",\n    \"OECD's Base Erosion and Profit Shifting (BEPS) Action Plan\",\n    \"legal issues of international commercial transactions\"\n  ],\n  \"skills\": [\n    \"analysis of international tax and trade law\",\n    \"application of tax treaties\",\n    \"understanding of international commercial transactions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"international trading of commodities\",\n    \"compliance with international tax regulations\",\n    \"strategic planning for international businesses\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF3226",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"leadership\",\n    \"crisis management\",\n    \"sustainability\",\n    \"commodity trading\",\n    \"commodity markets\"\n  ],\n  \"skills\": [\n    \"strategic management\",\n    \"decision making in crisis situations\",\n    \"sustainable practices in trading\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"commodity trading strategies\",\n    \"managing crises in business environments\",\n    \"implementing sustainability practices in commodity markets\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF3212",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"commodity trading\",\n    \"maritime arrangements\",\n    \"legal aspects\",\n    \"financing of international trade transactions\"\n  ],\n  \"skills\": [\n    \"understanding of trade finance products\",\n    \"application of concepts and practices in international trade\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"careers in international trading\",\n    \"careers in commercial banking\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BF3213",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Overview of key risks in commodities/energy trading organizations\",\n    \"Assessment and identification of existing and emerging risks\",\n    \"Maintenance of an effective risk management framework\",\n    \"Basic risk management techniques\"\n  ],\n  \"skills\": [\n    \"Understanding and managing risk across an organization\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Risk management in trading organizations\",\n    \"Careers in trading and risk management\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ET5211",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"fundamental knowledge in entrepreneurship\",\n    \"innovation\",\n    \"entrepreneurial mindset\",\n    \"technology innovation\"\n  ],\n  \"skills\": [\n    \"developing the entrepreneurial mindset\",\n    \"asking questions about technology applications\",\n    \"understanding technology commercialization\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"applications of new technology\",\n    \"identifying main users\",\n    \"determining who will pay for technology\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ET5213",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"theoretical concepts of strategy\",\n    \"organization design\",\n    \"entrepreneurial motivation\",\n    \"new venture types\",\n    \"competitive analysis\",\n    \"go-to market strategies\",\n    \"raising funds for start-ups\",\n    \"harnessing human capital\",\n    \"executing operations for sustainable growth\"\n  ],\n  \"skills\": [\n    \"managing new ventures\",\n    \"scaling up ventures\",\n    \"developing new venture strategies\",\n    \"addressing growth impediments\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"starting new ventures\",\n    \"growth and development of ventures\",\n    \"strategic planning in entrepreneurship\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ET5212",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"recognizing and evaluating new venture opportunities\",\n    \"issues faced by entrepreneurs when starting a venture\",\n    \"difference between an opportunity and an idea\",\n    \"value proposition and its application to a new venture\",\n    \"need for sustainable competitive advantage\",\n    \"methods to estimate profitability of a new venture\",\n    \"assessing potential and interest in becoming an entrepreneur\"\n  ],\n  \"skills\": [\n    \"fundamental skills for starting and growing a new business\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"starting and growing a new business\",\n    \"entrepreneurial decision-making\",\n    \"evaluating new business opportunities\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ET5214",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Funding needs of new and young ventures\",\n    \"Unique considerations for new ventures compared to established companies\",\n    \"Alternative fundraising avenues for startups\",\n    \"Requirements of professional investors in new ventures\",\n    \"Differences between venture capital funds and public-equity investors\"\n  ],\n  \"skills\": [\n    \"Approach to raising funds from professional investors\",\n    \"Understanding unique requirements of venture capital funds\",\n    \"Enhancing probability of securing funding for ventures\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Securing funding for entrepreneurial ventures\",\n    \"Career preparation in the venture capital industry\",\n    \"Corporate venture investments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1100",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"functions\",\n    \"limits\",\n    \"continuity\",\n    \"derivatives\",\n    \"integrals\",\n    \"differentiation formulas\",\n    \"trigonometric derivatives\",\n    \"chain rule\",\n    \"implicit differentiation\",\n    \"linear approximation\",\n    \"extreme values\",\n    \"mean value theorem\",\n    \"curve sketching\",\n    \"optimization\",\n    \"Newton's method\",\n    \"antiderivatives\"\n  ],\n  \"skills\": [\n    \"computation of derivatives\",\n    \"application of derivatives to optimization problems\",\n    \"related rates of change problems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"foundation for advanced studies in mathematics\",\n    \"application in physics\",\n    \"application in engineering\",\n    \"application in related subjects\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1200",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Vectors\",\n    \"Matrices\",\n    \"Solving systems of linear equations\",\n    \"Gaussian elimination algorithm\",\n    \"General vector spaces\",\n    \"Linear independence\",\n    \"Fundamental subspaces associated with a matrix\",\n    \"Least squares solution to an inconsistent system of linear equations\"\n  ],\n  \"skills\": [\n    \"Performing basic operations on vectors and matrices\",\n    \"Applying the Gaussian elimination algorithm\",\n    \"Finding least squares solutions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Mathematics courses\",\n    \"Engineering applications\",\n    \"Solving real-world systems of equations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1300",
+    "inferredSummary": "```json\n{\n    \"knowledge\": [\n        \"core mathematical concepts\",\n        \"elementary logic\",\n        \"mathematical statements\",\n        \"quantified statements\",\n        \"sets\",\n        \"operations on sets\",\n        \"Cartesian products\",\n        \"properties of sets\",\n        \"natural numbers\",\n        \"integers\",\n        \"rational numbers\",\n        \"real numbers\",\n        \"complex numbers\",\n        \"relations\",\n        \"equivalence relations\",\n        \"equivalence classes\",\n        \"functions\",\n        \"injective functions\",\n        \"surjective functions\",\n        \"inverse functions\",\n        \"composition of functions\",\n        \"division algorithm\",\n        \"greatest common divisor\",\n        \"Euclidean algorithm\",\n        \"fundamental theorem of arithmetic\",\n        \"modulo arithmetic\"\n    ],\n    \"skills\": [\n        \"understanding and applying logic in mathematics\",\n        \"working with sets and set operations\",\n        \"manipulating different types of numbers\",\n        \"analyzing relations and functions\",\n        \"performing algorithms related to division and gcd\"\n    ],\n    \"technologies\": null,\n    \"applications\": [\n        \"solving mathematical problems in various fields\",\n        \"applying mathematical logic in computer science\",\n        \"using set theory in database management\",\n        \"analyzing data structures in programming\"\n    ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1101",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Definite integrals\",\n    \"Fundamental Theorems of Calculus\",\n    \"Area of plane regions\",\n    \"Volumes of solids\",\n    \"Length of arcs\",\n    \"Mean Value Theorem for integrals\",\n    \"Techniques of integration\",\n    \"Numerical integration\",\n    \"Improper integrals\",\n    \"Monotonic and bounded sequences\",\n    \"Newton's method\",\n    \"Infinite series\",\n    \"Tests for convergence and divergence\",\n    \"Alternating series\",\n    \"Absolute and conditional convergence criteria\",\n    \"Differentiation and integration of power series\",\n    \"Taylor series\",\n    \"Binomial series\",\n    \"Fourier series\"\n  ],\n  \"skills\": [\n    \"Applying techniques of integration\",\n    \"Conducting numerical integration\",\n    \"Using Newton's method for root-finding\",\n    \"Analyzing convergence and divergence of series\",\n    \"Differentiating and integrating power series\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH1201",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"linear transformations\",\n    \"kernels and images\",\n    \"inner products\",\n    \"inner product spaces\",\n    \"orthonormal sets\",\n    \"Gram-Schmidt process\",\n    \"eigenvectors\",\n    \"eigenvalues\",\n    \"matrix diagonalization\",\n    \"symmetric matrices\",\n    \"Hermitian matrices\",\n    \"quadratic forms\",\n    \"bilinear forms\",\n    \"Jordan normal form\",\n    \"canonical forms\"\n  ],\n  \"skills\": [\n    \"application of linear transformations\",\n    \"calculating eigenvectors and eigenvalues\",\n    \"performing matrix diagonalization\",\n    \"using Gram-Schmidt process\",\n    \"working with quadratic and bilinear forms\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"data analysis\",\n    \"machine learning\",\n    \"computer graphics\",\n    \"engineering problems\",\n    \"quantum mechanics\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH1301",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"basics of counting\",\n    \"inclusion-exclusion principle\",\n    \"pigeonhole principle\",\n    \"permutations and combinations\",\n    \"binomial theorem\",\n    \"recurrence relations\",\n    \"linear recurrence relations\",\n    \"graph concepts\",\n    \"Shortest Paths\",\n    \"Euler Paths\",\n    \"Hamilton Paths\",\n    \"Cycles\",\n    \"graph coloring\",\n    \"planarity\",\n    \"weighted graphs\",\n    \"directed graphs\"\n  ],\n  \"skills\": [\n    \"problem-solving using discrete mathematics\",\n    \"application of counting principles\",\n    \"graph analysis and interpretation\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"algorithm design\",\n    \"computer science\",\n    \"optimization problems\",\n    \"network design\",\n    \"combinatorial problems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "PS0002",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic techniques for data analysis\",\n    \"Machine learning\",\n    \"Dimension reduction for big data\",\n    \"Supervised learning\",\n    \"Unsupervised learning\",\n    \"Reinforcement learning\",\n    \"Markov decision process\",\n    \"Q-learning\"\n  ],\n  \"skills\": [\n    \"Hands-on computational tools\",\n    \"Applying various methods to data examples\",\n    \"Case study analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Data examples and case studies from research and industrial sources\",\n    \"Application of data science in the Singapore context\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4900",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"Research methodologies\", \"Advanced topic exploration\", \"Thesis writing\"],\n  \"skills\": [\"Conducting research\", \"Data analysis\", \"Academic writing\"],\n  \"technologies\": null,\n  \"applications\": [\"Preparation for graduate-level research\", \"Industry research projects\", \"Academic publishing\"]\n}\n```"
+  },
+  {
+    "courseCode": "MH2220",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Group theory\",\n    \"Axiomatic concepts\",\n    \"Logical thinking\"\n  ],\n  \"skills\": [\n    \"Developing logical thinking\",\n    \"Studying concrete examples\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH3100",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic properties of real numbers\",\n    \"Supremum and infimum\",\n    \"Completeness axiom\",\n    \"Open and closed sets\",\n    \"Compact sets\",\n    \"Countable sets\",\n    \"Limits and convergence of sequences\",\n    \"Subsequences\",\n    \"Bolzano-Weierstrass theorem\",\n    \"Cauchy sequences\",\n    \"Infinite series\",\n    \"Double summations\",\n    \"Products of infinite series\",\n    \"Limits of functions\",\n    \"Continuity\",\n    \"Uniform continuity\",\n    \"Intermediate value theorem\",\n    \"Extreme-value theorem\",\n    \"Differentiability\",\n    \"Derivatives\",\n    \"Intermediate value property\",\n    \"Cauchy mean value theorem\",\n    \"Taylor's theorem\",\n    \"Lagrange's form of the remainder\",\n    \"Sequence and series of functions\",\n    \"Uniform convergence and differentiation\",\n    \"Power series\",\n    \"Radius of convergence\",\n    \"Local uniform convergence of power series\"\n  ],\n  \"skills\": [\n    \"Analyzing limits and convergence\",\n    \"Applying theorems related to sequences and series\",\n    \"Understanding continuity and differentiability\",\n    \"Working with power series\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Theoretical foundation for advanced mathematics\",\n    \"Application in real analysis contexts such as optimization, economics, and engineering\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3101",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"analytic functions of one complex variable\",\n    \"Cauchy-Riemann equations\",\n    \"contour integrals\",\n    \"Cauchy's theorem\",\n    \"Cauchy's integral formula\",\n    \"maximum modulus theorem\",\n    \"Liouville's theorem\",\n    \"fundamental theorem of algebra\",\n    \"Morera's theorem\",\n    \"Taylor series\",\n    \"Laurent series\",\n    \"singularities of analytic functions\",\n    \"residue theorem\",\n    \"calculus of residues\",\n    \"Fourier transforms\",\n    \"inversion formula\",\n    \"convolution\",\n    \"Parseval's formula\"\n  ],\n  \"skills\": [\n    \"performing contour integrals\",\n    \"applying the residue theorem\",\n    \"working with Fourier transforms\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH3220",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"ring theory\",\n    \"axiomatic concepts\",\n    \"logical thinking\"\n  ],\n  \"skills\": [\n    \"developing logical thinking\",\n    \"applying theoretical concepts to concrete examples\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH3210",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"modular arithmetic\",\n    \"Chinese remainder theorem\",\n    \"Fermat's little theorem\",\n    \"Wilson's theorem\",\n    \"number-theoretic functions (τ, σ, Euler's φ-function)\",\n    \"Möbius inversion formula\",\n    \"primitive roots and indices\",\n    \"Legendre's symbols\",\n    \"quadratic reciprocity law\",\n    \"continued fractions\",\n    \"Pell's equations\",\n    \"primality tests\",\n    \"factorization of integers\"\n  ],\n  \"skills\": [\n    \"application of number theory to cryptography\",\n    \"understanding of RSA cryptosystem\"\n  ],\n  \"technologies\": [\n    \"RSA cryptosystem\"\n  ],\n  \"applications\": [\n    \"cryptography\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3300",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"connectivity and matchings\",\n    \"Hall's theorem\",\n    \"Menger's theorem\",\n    \"network flows\",\n    \"paths and cycles\",\n    \"complete subgraphs\",\n    \"Turán's theorem\",\n    \"Erdös-Stone theorem\",\n    \"graph colouring\",\n    \"four-colour theorem\",\n    \"Ramsey theory\",\n    \"probabilistic methods in graph theory\"\n  ],\n  \"skills\": [\n    \"solving graph-theoretic problems using software\"\n  ],\n  \"technologies\": [\n    \"software\"\n  ],\n  \"applications\": [\n    \"solving practical problems in various industries using graph theory concepts\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3320",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic concepts of determinism and randomness\",\n    \"Dynamical system theory\",\n    \"Chaotic and nonlinear systems\"\n  ],\n  \"skills\": [\n    \"Computational methods for studying dynamical systems\",\n    \"Analytical methods for studying chaotic systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH3400",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"mathematical concepts for analysis of algorithms\",\n    \"fundamental algorithm design techniques\",\n    \"network algorithms\",\n    \"matrix algorithms\",\n    \"optimization algorithms\",\n    \"algorithms for data analysis and machine learning\",\n    \"combinatorial optimization\",\n    \"operations research\"\n  ],\n  \"skills\": [\n    \"algorithm design\",\n    \"data analysis\",\n    \"optimization techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"network problems\",\n    \"matrix problems\",\n    \"optimization problems\",\n    \"data analysis problems\",\n    \"machine learning problems\",\n    \"combinatorial optimization problems\",\n    \"operations research problems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3401",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Quantitative biology\",\n    \"Signal and noise in biological systems\",\n    \"Mathematical techniques related to biology and biophysics\"\n  ],\n  \"skills\": [\n    \"Application of mathematical techniques\",\n    \"Analytical skills in understanding biological systems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Understanding biological phenomena\",\n    \"Biophysics research\",\n    \"Quantitative analysis in biology\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3512",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"theory of stochastic processes\",\n    \"gambling problems\",\n    \"random walks\",\n    \"discrete-time Markov chains\",\n    \"first step analysis\",\n    \"hitting probabilities\",\n    \"mean hitting times\",\n    \"classification of states\",\n    \"branching processes\",\n    \"continuous-time Markov chains\"\n  ],\n  \"skills\": [\n    \"analyzing stochastic processes\",\n    \"solving gambling problems\",\n    \"applying Markov chain concepts\",\n    \"performing first step analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"modeling random systems in various fields\",\n    \"predictive modeling in finance and risk assessment\",\n    \"decision-making processes in operations research\",\n    \"network theory and communication systems\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3520",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"numerical optimisation\",\n    \"statistical learning\",\n    \"function approximation\",\n    \"coding theory\"\n  ],\n  \"skills\": [\n    \"analytical skills to investigate deep learning\",\n    \"mathematical reasoning\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"understanding when deep learning can be expected to work well\",\n    \"evaluating the effectiveness of deep learning in various scenarios\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3600",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Topology\",\n    \"Calculus on manifolds\",\n    \"Generalization of ideas from Calculus I, II, and III\",\n    \"Infinite-dimensional spaces\",\n    \"Non-Euclidean spaces\",\n    \"Algebraic topology\",\n    \"Functional analysis\",\n    \"Differential geometry\",\n    \"Riemannian geometry\",\n    \"Symplectic geometry\",\n    \"Poisson geometry\",\n    \"Lie theory\"\n  ],\n  \"skills\": [\n    \"Formulating mathematical problems\",\n    \"Solving mathematical problems using topology and global analysis\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Physical sciences\",\n    \"Engineering\",\n    \"Dynamical systems\",\n    \"Mechanics\",\n    \"Symmetry analysis\",\n    \"Control theory\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH3700",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"theory of numerical approximation techniques\",\n    \"commonly used numerical algorithms\",\n    \"computational errors\",\n    \"numerical methods for solving systems of linear equations\",\n    \"iterative methods for systems of linear equations\",\n    \"polynomial interpolation\",\n    \"numerical integration\",\n    \"numerical solutions of nonlinear equations\"\n  ],\n  \"skills\": [\n    \"applying numerical approximation techniques\",\n    \"implementing numerical algorithms\",\n    \"solving systems of linear equations\",\n    \"performing polynomial interpolation\",\n    \"conducting numerical integration\",\n    \"computing numerical solutions for nonlinear equations\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"solving engineering problems\",\n    \"data analysis\",\n    \"scientific computing\",\n    \"financial modeling\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4100",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Basic topology on the real line and extended real line\",\n    \"Measurable sets and measurable functions\",\n    \"Lebesgue integration\",\n    \"Differentiation\",\n    \"Bounded variation\",\n    \"Absolute continuity\",\n    \"Convex functions\",\n    \"Classical Banach spaces\"\n  ],\n  \"skills\": [\n    \"Understanding of real analysis concepts\",\n    \"Application of Lebesgue integration techniques\",\n    \"Analysis of measurable functions\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH4110",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"first-order equations\",\n    \"quasi-linear equations\",\n    \"general first-order equation for a function of two variables\",\n    \"Cauchy problem\",\n    \"wave equation\",\n    \"wave equation in two independent variables\",\n    \"Cauchy problem for hyperbolic equations in two independent variables\",\n    \"heat equation\",\n    \"weak maximum principle for parabolic equations\",\n    \"Cauchy problem for heat equation\",\n    \"regularity of solutions to heat equation\",\n    \"Laplace equation\",\n    \"Green's formulas\",\n    \"harmonic functions\",\n    \"maximum principle for Laplace equation\",\n    \"Dirichlet problem\",\n    \"Green's function\",\n    \"Poisson's formula\"\n  ],\n  \"skills\": [\n    \"solving partial differential equations\",\n    \"applying maximum principles\",\n    \"utilizing Green's functions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"modeling physical phenomena such as heat transfer and wave propagation\",\n    \"solving engineering problems\",\n    \"applying mathematical methods to real-world scenarios in physics and engineering\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4200",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Unique factorization domains\",\n    \"Euclidean domains\",\n    \"Principal ideal domains\",\n    \"Modules\",\n    \"Submodules\",\n    \"Homomorphisms\",\n    \"Quotient modules\",\n    \"Modules over principal ideal domains\",\n    \"Field extensions\",\n    \"Automorphisms of fields\",\n    \"Splitting fields\",\n    \"Normal extensions\",\n    \"Separable extensions\",\n    \"Galois extensions\",\n    \"Galois groups\",\n    \"Galois correspondence\",\n    \"Finite fields\"\n  ],\n  \"skills\": [\n    \"None\"\n  ],\n  \"technologies\": [\n    \"None\"\n  ],\n  \"applications\": [\n    \"None\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4300",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Recursions\",\n    \"Generating functions\",\n    \"Partitions\",\n    \"Tableaux\",\n    \"Designs\",\n    \"Latin squares\",\n    \"Combinatorial designs\",\n    \"Projective geometries\",\n    \"Extremal combinatorics\",\n    \"Asymptotic analysis\"\n  ],\n  \"skills\": [\n    \"Problem-solving in combinatorial contexts\",\n    \"Applying theoretical concepts to practical scenarios\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Algorithm design\",\n    \"Optimization problems\",\n    \"Data analysis\",\n    \"Computer science\",\n    \"Operations research\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4301",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Partially-ordered sets\",\n    \"Well-orderings and order-types\",\n    \"Induction and recursion on ordinals\",\n    \"Ordinal arithmetic\",\n    \"Cardinals\",\n    \"Cardinal arithmetic\",\n    \"Axiom of choice and its equivalences\",\n    \"Axiom of determinacy\",\n    \"Propositional calculus\",\n    \"Truth tables\",\n    \"Validity and contradictions\",\n    \"Predicate calculus with equality\",\n    \"Completeness and compactness theorems\",\n    \"Löwenheim-Skolem theorem\"\n  ],\n  \"skills\": [\n    \"Analyzing and constructing logical arguments\",\n    \"Applying set theory to various mathematical problems\",\n    \"Understanding and utilizing different types of orders\",\n    \"Performing operations involving ordinals and cardinals\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Mathematical reasoning in computer science\",\n    \"Theoretical foundations for algorithms and data structures\",\n    \"Applications in artificial intelligence and formal verification\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4302",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Models of computation\",\n    \"Finitary representations\",\n    \"Formal languages\",\n    \"Chomsky's grammars\",\n    \"Finite automata\",\n    \"Regular expressions\",\n    \"Regular grammars\",\n    \"Properties of regular languages\",\n    \"Pumping lemma for regular languages\",\n    \"Pushdown automata\",\n    \"Context free languages\",\n    \"Context free grammars\",\n    \"Pumping lemma for context free languages\",\n    \"Turing machines\",\n    \"Church-Turing thesis\",\n    \"Computability\",\n    \"Uncountable numbers\",\n    \"Diagonalization argument\",\n    \"Computably enumerable sets\",\n    \"Post’s problem\",\n    \"Nondeterministic Turing machines\",\n    \"Classes P and NP\",\n    \"Polynomial-time reductions\",\n    \"Cook’s Theorem\",\n    \"Satisfiability\",\n    \"NP-complete problems\",\n    \"Co-NP space\"\n  ],\n  \"skills\": [\n    \"Constructing Turing machines\",\n    \"Analyzing formal languages\",\n    \"Applying pumping lemmas\",\n    \"Understanding computability concepts\",\n    \"Solving problems related to NP-completeness\",\n    \"Performing polynomial-time reductions\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Theoretical foundations for computer science\",\n    \"Algorithm design and analysis\",\n    \"Complexity theory\",\n    \"Software development involving formal languages\",\n    \"Understanding limitations of computation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4310",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"definition of a linear code\",\n    \"dimension of a linear code\",\n    \"length of a linear code\",\n    \"generator matrix\",\n    \"parity check matrix\",\n    \"dual code\",\n    \"Hamming distance\",\n    \"Hamming weight\",\n    \"Hamming codes\",\n    \"perfect codes\",\n    \"Golay codes\",\n    \"maximum distance separable (MDS) codes\",\n    \"Reed-Mueller codes\",\n    \"BCH codes\",\n    \"Reed-Solomon codes\",\n    \"bounds on code parameters\"\n  ],\n  \"skills\": [\n    \"None\"\n  ],\n  \"technologies\": [\n    \"None\"\n  ],\n  \"applications\": [\n    \"None\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4311",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Classical ciphers\",\n    \"Cryptanalysis\",\n    \"Linear complexity\",\n    \"Data Encryption Standard (DES)\",\n    \"RSA cryptosystem\",\n    \"Primality testing\",\n    \"Factorization of integers\",\n    \"Discrete logarithms\",\n    \"Digital Signature Standard\"\n  ],\n  \"skills\": [\n    \"Cryptanalysis techniques\",\n    \"Implementing cryptographic algorithms\"\n  ],\n  \"technologies\": [\n    \"Data Encryption Standard (DES)\",\n    \"RSA cryptosystem\",\n    \"Digital Signature Standard\"\n  ],\n  \"applications\": [\n    \"Data security\",\n    \"Secure communications\",\n    \"Digital signatures\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4312",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Information theory\",\n    \"Coding theory\",\n    \"Cryptography\"\n  ],\n  \"skills\": [\n    \"Analysis of information systems\",\n    \"Implementation of coding techniques\",\n    \"Application of cryptographic methods\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Secure communication\",\n    \"Data encryption\",\n    \"Error detection and correction in data transmission\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4320",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"strategic-form games\",\n    \"domination\",\n    \"Nash Equilibria\",\n    \"mixed strategies\",\n    \"evolutionary game theory\",\n    \"maxmin strategies\",\n    \"zero-sum games\",\n    \"extensive-form games\",\n    \"Zermelo's theorem\",\n    \"subgame-perfect equilibrium\",\n    \"games of incomplete information\",\n    \"single-item auctions\",\n    \"single-parameter environment\",\n    \"Myerson's lemma\",\n    \"VCG mechanisms\",\n    \"combinatorial auctions\",\n    \"revenue equivalence\"\n  ],\n  \"skills\": [\n    \"analyzing game strategies\",\n    \"applying game theory concepts to economic models\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"decision-making in competitive environments\",\n    \"designing auctions and pricing strategies\",\n    \"analyzing strategic interactions in economics\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4510",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"data analytics\",\n    \"optimal decision rules\",\n    \"K-nearest neighbors methods\",\n    \"linear models for regression\",\n    \"generalized linear models for classification\",\n    \"cross-validation methods\",\n    \"bootstrap methods\",\n    \"subset selection\",\n    \"ridge regression\",\n    \"lasso\",\n    \"artificial neural networks\",\n    \"classification and regression trees\",\n    \"ensemble methods\",\n    \"support vector machines\",\n    \"association analysis\"\n  ],\n  \"skills\": [\n    \"applying K-nearest neighbors methods\",\n    \"building linear regression models\",\n    \"implementing generalized linear models\",\n    \"performing cross-validation\",\n    \"using bootstrap methods\",\n    \"conducting subset selection\",\n    \"applying ridge regression and lasso\",\n    \"developing artificial neural networks\",\n    \"utilizing classification and regression trees\",\n    \"implementing ensemble methods\",\n    \"applying support vector machines\",\n    \"conducting association analysis\"\n  ],\n  \"technologies\": [\n    \"K-nearest neighbors\",\n    \"linear regression\",\n    \"generalized linear models\",\n    \"cross-validation\",\n    \"bootstrap methods\",\n    \"artificial neural networks\",\n    \"classification and regression trees\",\n    \"support vector machines\"\n  ],\n  \"applications\": [\n    \"data-driven decision making in business\",\n    \"predictive modeling\",\n    \"classification tasks\",\n    \"risk assessment\",\n    \"market analysis\",\n    \"customer segmentation\",\n    \"fraud detection\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4512",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"design and analysis of clinical trials\",\n    \"statistical aspects of clinical trials\",\n    \"phases of clinical trials\",\n    \"objectives and endpoints\",\n    \"study cohort\",\n    \"controls\",\n    \"randomization and blinding\",\n    \"sample size determination\",\n    \"treatment allocation\",\n    \"monitoring trial progress\",\n    \"compliance effects\",\n    \"ethical issues\",\n    \"quality of life assessment\",\n    \"data analysis involving multiple treatment groups and endpoints\",\n    \"stratification and subgroup analysis\",\n    \"intent to treat analysis\",\n    \"analysis of compliance data\",\n    \"surrogate endpoints\",\n    \"multi-centre trials\",\n    \"good practice versus misconduct\"\n  ],\n  \"skills\": [\n    \"designing clinical trials\",\n    \"analyzing clinical trial data\",\n    \"determining sample sizes\",\n    \"conducting randomization and blinding\",\n    \"monitoring compliance and trial progress\",\n    \"addressing ethical issues in trials\",\n    \"performing subgroup analysis\",\n    \"applying intent to treat analysis\",\n    \"analyzing surrogate endpoints\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"designing and implementing clinical trials in pharmaceutical and healthcare industries\",\n    \"conducting statistical analysis for clinical research\",\n    \"ensuring compliance with ethical standards in clinical research\",\n    \"evaluating the effectiveness of new treatments or interventions\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4514",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Discrete-Time martingales\",\n    \"assets\",\n    \"portfolios\",\n    \"arbitrage\",\n    \"discrete-time models\",\n    \"pricing in discrete time\",\n    \"hedging in discrete time\",\n    \"Brownian motion\",\n    \"stochastic calculus\",\n    \"the Black-Scholes equation\",\n    \"Martingale approach to pricing and hedging\",\n    \"estimation of volatility\",\n    \"basic numerical methods\"\n  ],\n  \"skills\": [\n    \"pricing and hedging strategies\",\n    \"application of stochastic calculus\",\n    \"numerical methods for financial modeling\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"financial modeling\",\n    \"risk management\",\n    \"option pricing\",\n    \"portfolio management\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4519",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Introduction to financial econometrics\",\n    \"Application of statistical tools in finance\",\n    \"Econometric methods used in analysing financial data\",\n    \"Modelling financial data\"\n  ],\n  \"skills\": [\n    \"Analysing financial data\",\n    \"Modelling financial data using econometric methods\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH4521",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Multi-armed bandits: theory and practice\",\n    \"Markov decision processes (MDPs)\",\n    \"Fundamental Theorem of MDPs\",\n    \"Temporal-Difference methods\",\n    \"Policy gradient methods\",\n    \"Model-based reinforcement learning\"\n  ],\n  \"skills\": [\n    \"Implementing reinforcement learning algorithms\",\n    \"Applying theoretical concepts to practical scenarios\"\n  ],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "MH4522",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Statistical modelling of random patterns and structures in spatial contexts\",\n    \"Stochastic geometry\",\n    \"Random sets and structures in one or higher dimensions\"\n  ],\n  \"skills\": [\n    \"Data analysis using statistical methods\",\n    \"Modeling spatial data\",\n    \"Application of computational tools in spatial contexts\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Geophysical sciences\",\n    \"Life and earth sciences\",\n    \"Communication engineering\",\n    \"Social network analysis\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4600",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"point-set topology\",\n    \"homotopy\",\n    \"CW complexes\",\n    \"simplicial complexes\",\n    \"fundamental group\",\n    \"homology groups\"\n  ],\n  \"skills\": [\n    \"None\"\n  ],\n  \"technologies\": [\n    \"None\"\n  ],\n  \"applications\": [\n    \"None\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4601",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"curves\",\n    \"surfaces and curvature\",\n    \"manifolds\",\n    \"differential forms\"\n  ],\n  \"skills\": [\n    \"None\"\n  ],\n  \"technologies\": [\n    \"None\"\n  ],\n  \"applications\": [\n    \"None\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4700",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Finite difference formulae\",\n    \"Consistency of difference schemes\",\n    \"Finite difference methods for ordinary differential equations\",\n    \"Classification of second-order partial differential equations\",\n    \"First and second order characteristics\",\n    \"Stability analysis (matrix method and von Neumann method)\",\n    \"Lax's equivalence theorem for convergence\",\n    \"Method of characteristics\",\n    \"Application to heat equation, wave equation and Poisson's equation\"\n  ],\n  \"skills\": [\n    \"Applying finite difference methods to solve ordinary differential equations\",\n    \"Analyzing the stability of difference schemes\",\n    \"Classifying partial differential equations\",\n    \"Using the method of characteristics for solving PDEs\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Numerical solutions to heat equations\",\n    \"Numerical solutions to wave equations\",\n    \"Numerical solutions to Poisson's equations\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4701",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"One-dimensional optimization\",\n    \"Sectioning methods\",\n    \"Newton’s method\",\n    \"Unconstrained optimization\",\n    \"Optimality conditions\",\n    \"Steepest descent method\",\n    \"Newton descent method\",\n    \"Set-constrained optimization\",\n    \"Conditional gradient method\",\n    \"Constrained optimization\",\n    \"Lagrange multiplier theory\",\n    \"Karush-Kuhn-Tucker theory\",\n    \"Augmented Lagrangian method\",\n    \"Barrier method\"\n  ],\n  \"skills\": [\n    \"Applying optimization methods\",\n    \"Utilizing optimality conditions\",\n    \"Implementing gradient methods\",\n    \"Solving constrained optimization problems\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Optimization in operations research\",\n    \"Algorithm development for resource allocation\",\n    \"Problem-solving in engineering and economics\",\n    \"Modeling and decision-making in various industries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4702",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"probabilistic methods in operations research\",\n    \"statistics\",\n    \"queueing theory\",\n    \"performance analysis\",\n    \"simulation of queueing systems\",\n    \"stochastic programming\",\n    \"modeling and algorithms for stochastic optimization\",\n    \"Markov decision process\",\n    \"stochastic approximation\"\n  ],\n  \"skills\": [\n    \"analyzing queueing systems\",\n    \"performing stochastic optimization\",\n    \"implementing simulation techniques\",\n    \"applying Markov decision processes\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"operations research\",\n    \"performance optimization in service systems\",\n    \"resource allocation problems\",\n    \"decision-making in uncertain environments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4710",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\"Scientific computation\", \"Applied mathematics\"],\n  \"skills\": [\"Problem-solving\", \"Analytical skills\"],\n  \"technologies\": null,\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "PS0001",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Computational thinking\",\n    \"Derivation of simple algorithms\",\n    \"Internal operations of a processor\",\n    \"Socio-ethical issues of computing technology\"\n  ],\n  \"skills\": [\n    \"Coding programs\",\n    \"Problem-solving in mathematics and science\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"Solving basic problems in mathematics and science\",\n    \"Understanding the impact of computing technology in society\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "SC4001 ",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"underlying principles of neural networks\",\n    \"architectures of deep neural networks\",\n    \"learning algorithms of deep neural networks\"\n  ],\n  \"skills\": [\n    \"understanding of neural network concepts\",\n    \"application of deep learning techniques\"\n  ],\n  \"technologies\": null,\n  \"applications\": [\n    \"artificial intelligence\",\n    \"data science\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "MH4311 ",
+    "inferredSummary": "```json\n{\n  \"knowledge\": [\n    \"Classical ciphers\",\n    \"Cryptanalysis\",\n    \"Linear complexity\",\n    \"Data Encryption Standard (DES)\",\n    \"RSA cryptosystem\",\n    \"Primality testing\",\n    \"Factorization of integers\",\n    \"Discrete logarithms\",\n    \"Digital signatures\",\n    \"Digital Signature Standard\"\n  ],\n  \"skills\": [\n    \"Understanding of cryptographic algorithms\",\n    \"Ability to perform cryptanalysis\",\n    \"Implementation of ciphers\",\n    \"Primality testing and integer factorization techniques\"\n  ],\n  \"technologies\": [\n    \"Data Encryption Standard (DES)\",\n    \"RSA cryptosystem\",\n    \"Digital Signature Standard\"\n  ],\n  \"applications\": [\n    \"Secure communication\",\n    \"Data protection\",\n    \"Digital signatures for authentication\"\n  ]\n}\n```"
+  }
+]

@@ -1,0 +1,76 @@
+/* {
+    outline: 1px solid red;
+}*/
+
+.profile-page .center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-page select {
+    margin-top: 10px;
+}
+
+.profile-page button {
+    font-size: 15px;
+    height: 40px;
+    width: 100px;
+    margin: 0;
+}
+
+.profile-save-default {
+    background-color: var(--color-accent);
+}
+
+.profile-save-default:hover {
+    background-color: var(--color-primary);
+}
+
+.profile-save-saved {
+    background-color: rgb(12, 114, 12);
+}
+
+.profile-save-saved:hover {
+    background-color: rgb(12, 114, 12);;
+}
+
+.profile-page .dropdown-area {
+    align-items: center;
+    width: 600px;
+}
+
+.profile-page .degree-info-area, .cohort-info-area, .degree-type-info-area, .specialisation-info-area {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.profile-page .user-email, .degree-dropdown, .cohort-dropdown, .degree-type-dropdown, .specialisation-dropdown {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    width: 600px;
+    height: 43px;
+    align-self: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.profile-page .profile-incomplete-warning {
+    display: flex;
+    align-items: center;
+    width: 400px;
+    height: 40px;
+    color: var(--color-error);
+    font-size: 15px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.profile-page p {
+    padding: 0;
+    margin: 0;
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "courseCode": "AB1202",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the process of inferring unknowns under uncertainty\",\n    \"Learning programming skills in the R environment for statistical analyses\",\n    \"Covering elements of probability models\",\n    \"Learning basic theories in statistical inferences\",\n    \"Introduction to regression and simulation analysis\"\n  ],\n  \"applications\": [\n    \"Applying statistical inference methods to make data-driven decisions in various industries\",\n    \"Utilizing R programming for data analysis tasks in real-world scenarios\",\n    \"Implementing regression and simulation analysis in business, healthcare, and social sciences\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1301",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Foundational and intellectual skills to navigate the legal aspects of business\",\n    \"Understanding of legal methodology and main principles of law relating to business transactions\",\n    \"Knowledge of formation of contracts, terms of a contract, breach and termination of a contract, law of agency, business organisations, and torts\",\n    \"Competencies in how commercial law and business practices inter-relate and influence each other\",\n    \"Deeper understanding of legal issues impacting businesses\"\n  ],\n  \"applications\": [\n    \"Application of legal principles in forming contracts and understanding their terms\",\n    \"Ability to navigate breaches and terminations of contracts in business settings\",\n    \"Understanding the legal implications of agency relationships in business\",\n    \"Application of business law knowledge to various business organisations\",\n    \"Addressing tort issues that may arise in business contexts\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1601",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the behavior of individuals in organizations\",\n    \"Learn various organizational behavior theories and concepts\",\n    \"Apply theoretical frameworks to predict and influence behaviors in workplace settings\",\n    \"Explore the interactions between humans and robots in organizational contexts\",\n    \"Gain insights from cognitive sciences, AI, and neuroscience to improve workplace attitudes and behaviors\"\n  ],\n  \"applications\": [\n    \"Improving workforce motivation through understanding employee behavior\",\n    \"Implementing organizational behavior theories to enhance team dynamics\",\n    \"Applying knowledge of human-robot interactions in designing work processes\",\n    \"Utilizing AI and machine learning insights to foster better organizational practices\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BC2402",
+    "inferredSummary": "```json\n{\n    \"objectives\": [\n        \"Understand design principles for databases\",\n        \"Learn tools and techniques for data management\",\n        \"Analyze business processes to identify data requirements\",\n        \"Develop an information system to support business processes\",\n        \"Gather information for business analytics\"\n    ],\n    \"applications\": [\n        \"Implementing database solutions to enhance business decision-making\",\n        \"Supporting business analytics through effective data management\",\n        \"Applying design and development skills in real-world business scenarios\"\n    ]\n}\n```"
+  },
+  {
+    "courseCode": "BC2406",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduce students to various techniques for extracting useful insights from large volumes of data\",\n    \"Teach data exploration, visualization, and communication skills\",\n    \"Analyze large quantities of data to discover meaningful patterns and useful insights\",\n    \"Support decision-making through analytics\",\n    \"Familiarize students with the use of open source R software for analytics\"\n  ],\n  \"applications\": [\n    \"Utilization of analytics techniques in various industries\",\n    \"Exploitation of data opportunities in real-world scenarios\",\n    \"Development of critical skillsets required in the job market for analytics and data science professionals\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB1501",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn the basic principles of marketing\",\n    \"Understand marketing in relation to other disciplines\",\n    \"Develop customer-driven strategies\",\n    \"Identify potential market opportunities\",\n    \"Manage the marketing process\"\n  ],\n  \"applications\": [\n    \"Developing successful and sustainable business enterprises\",\n    \"Applying marketing principles in the Singapore market\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AB5101",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understanding the fundamental concepts and principles of business valuation\",\"Familiarity with the international valuation standards promulgated by the International Valuation Standards Council (IVSC)\",\"Knowledge of the various valuation approaches and methods used for business and equity transactions\",\"Insight into the role and behavior of business valuers in the financial and corporate world\",\"Ability to produce detailed valuation reports and address challenges such as discounts/premiums in valuation\",\"Exploration of technical and practical issues in business valuation\"],\"applications\":[\"Conducting business valuations for transactions in the marketplace\",\"Applying valuation methods for public listed entities and private companies\",\"Utilizing international valuation standards in professional practice\",\"Understanding the impact of business valuations on financial decision-making and corporate strategies\"]}\n```"
+  },
+  {
+    "courseCode": "AB5102",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding of white collar crimes in Singapore\",\n    \"Investigation methodology for fraud detection\",\n    \"Use of information technology forensics\",\n    \"Social media tracing for evidence examination\",\n    \"Examination of various fraudulent schemes (e.g., financial statements, cash receipt, cash disbursement, defalcation, cybercrimes)\",\n    \"Effective interviewing and interrogation techniques\",\n    \"Role of an expert witness in legal settings\"\n  ],\n  \"applications\": [\n    \"Application of investigation methodologies in corporate settings to detect fraud\",\n    \"Utilization of IT forensics and social media tracing in real-world investigations\",\n    \"Assessment of fraudulent schemes in financial audits and compliance checks\",\n    \"Implementation of interviewing techniques in legal and corporate investigations\",\n    \"Role of forensic accountants as expert witnesses in court cases\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AC2301",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the structure of the Singapore income tax\",\n    \"Understand the goods and services tax\",\n    \"Obtain a working knowledge of key tax concepts and principles\",\n    \"Recognize the impact of taxes on decision-making processes of businesses and individuals\",\n    \"Apply tax laws to ascertain the tax treatment of common business and personal transactions\",\n    \"Devise strategies for the minimization of tax costs\"\n  ],\n  \"applications\": [\n    \"Application of tax laws in business transactions\",\n    \"Application of tax laws in personal finance decisions\",\n    \"Strategic planning for tax minimization in businesses\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AC2302",
+    "inferredSummary": "```json\n{\n    \"objectives\": [\n        \"Understanding the legal framework governing companies\",\n        \"Examining the laws related to company constitution\",\n        \"Analyzing the relationships between various stakeholders\",\n        \"Exploring corporate governance mechanisms\",\n        \"Studying corporate finance and insolvency\"\n    ],\n    \"applications\": [\n        \"Application of legal knowledge in corporate compliance\",\n        \"Navigating corporate governance in business settings\",\n        \"Managing stakeholder relationships effectively\",\n        \"Understanding financial regulations and insolvency processes in real-world scenarios\"\n    ]\n}\n```"
+  },
+  {
+    "courseCode": "BL5305",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding income tax planning opportunities from Singapore's perspective\",\n    \"Identifying tax planning opportunities in the context of partnerships\",\n    \"Analyzing tax implications for foreign employees on international assignments in Singapore\",\n    \"Exploring selected corporate tax incentives and corporate restructuring\",\n    \"Determining tax treatment for resident companies receiving foreign income\",\n    \"Applying core legislative extracts and treaty provisions regarding Singapore tax treatment\"\n  ],\n  \"applications\": [\n    \"Utilizing knowledge of income tax planning in corporate finance and international business\",\n    \"Implementing tax strategies for partnerships and foreign employees to optimize tax liabilities\",\n    \"Applying corporate tax incentives and restructuring strategies to enhance business operations\",\n    \"Navigating tax compliance and planning for companies with foreign income\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "DA5001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn basic paint mixing techniques\",\n    \"Understand colour observation and composition\",\n    \"Master slow-drying, indirect oil painting techniques\",\n    \"Experiment with modernist direct application of wet-in-wet acrylic paint\",\n    \"Develop skills in perceptual painting and composition design\",\n    \"Explore the properties of oil and acrylic paints\",\n    \"Practice portraiture and night landscape painting\",\n    \"Understand the principles of abstraction and working from references\"\n  ],\n  \"applications\": [\n    \"Collaborate with local museum exhibitions\",\n    \"Engage in collective critique to enhance learning\",\n    \"Apply painting techniques in various artistic contexts\",\n    \"Utilize skills in community art projects with local artists and international students\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "DA5007",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand concepts of drawing relevant for animation\",\n    \"Develop visual thinking skills to analyze figures in motion\",\n    \"Apply results of life drawings to designs and creations\",\n    \"Engage in practical studies informed by the theory of design and movement\"\n  ],\n  \"applications\": [\n    \"Utilizing drawing skills in the animation industry\",\n    \"Creating more accurate and dynamic character animations\",\n    \"Applying visual analysis to enhance storytelling through movement\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "DF2002",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduce the history and diversity of experimental filmmaking\",\n    \"Analyze experimental film forms\",\n    \"Relate specific knowledge from the experimental field to classical narrative cinema\",\n    \"Develop skills for a critical approach to film\",\n    \"Provide a historical and theoretical basis for practical film-making projects\",\n    \"Support future research in Film Studies\"\n  ],\n  \"applications\": [\n    \"Application of analytical methods to other filmic concepts and theories\",\n    \"Informed decision-making in practical film-making projects\",\n    \"Enhanced understanding of artistic strategies in the filmmaking industry\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "DF3010",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the stages of filmmaking processes\",\n    \"Explore various alternate forms of (non) narrative story structures\",\n    \"Learn conceptual and production strategies in experimental film\",\n    \"Analyze key historical and contemporary examples of experimental film\",\n    \"Develop practical skills through exercises and projects in experimental film\"\n  ],\n  \"applications\": [\n    \"Creation of experimental films in artistic and commercial contexts\",\n    \"Application of experimental techniques to enhance storytelling in media\",\n    \"Integration of experimental film practices into broader film production and research\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "DF5001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the history and theory of documentary filmmaking.\",\n    \"Explore different genres and practices of cinematic non-fiction.\",\n    \"Identify and conceptualize documentary topics.\",\n    \"Research and negotiate access to characters or events.\",\n    \"Manage production through budgeting and scheduling.\",\n    \"Create a short non-fiction cinematic narrative with artistic vision and intellectual purpose.\",\n    \"Appreciate the ethical precepts and aesthetic aspects of documentary films.\"\n  ],\n  \"applications\": [\n    \"Production of documentary films for educational, political, or informational purposes.\",\n    \"Utilization of documentary techniques in journalism and media.\",\n    \"Application of ethical considerations in real-world storytelling.\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BS1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to biology at the molecular, cellular, tissue, and body levels\",\n    \"Understanding the unifying theme of all living things\",\n    \"Study of evolution and biodiversity\",\n    \"Learning about metabolism and physiology\",\n    \"Exploration of current advances in biology\",\n    \"Understanding biology's interaction with other disciplines\"\n  ],\n  \"applications\": [\n    \"Preparation for advanced biology courses\",\n    \"Foundation for professional careers in teaching and research\",\n    \"Basic understanding of biology applicable in various fields\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BA2202",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Equip students with knowledge of the theory and practical applications of the mathematics of finance\",\n    \"Cover topics listed in the IFoA 2019 Curriculum CM1: Section 2-3 and CM2: Section 1-3\",\n    \"Provide partial credits for exemptions of CM1 and CM2 modules upon completion\"\n  ],\n  \"applications\": [\n    \"Utilization of mathematical finance principles in actuarial work\",\n    \"Application of financial mathematics in risk assessment and management\",\n    \"Implementation of financial models in real-world financial decision-making\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BA2203",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding of probability and statistics\",\n    \"Knowledge of statistical modelling relevant to actuarial science\",\n    \"Mastery of problem-solving skills\",\n    \"Familiarity with statistical packages such as MATLAB, SPSS, or SAS\"\n  ],\n  \"applications\": [\n    \"Application of statistical modelling techniques in actuarial science\",\n    \"Use of statistical analysis in industry for decision making\",\n    \"Practical use of statistical software for data analysis\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "BA3201",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding of assurances and annuities\",\n    \"Knowledge of prospective and retrospective reserves\",\n    \"Analysis of mortality profit\",\n    \"Comprehension of joint life status and last survivor status\",\n    \"Familiarity with contingent assurances and reversionary annuities\",\n    \"Application of multiple decrement models\",\n    \"Understanding of pension funds\",\n    \"Knowledge of discounted emerging cost techniques\",\n    \"Understanding demographic factors in life contingencies\"\n  ],\n  \"applications\": [\n    \"Applying knowledge of life contingencies in the insurance industry\",\n    \"Utilizing demographic data for risk assessment and pricing in insurance products\",\n    \"Implementing pension fund management strategies\",\n    \"Calculating reserves for various types of insurance products\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CH5221",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the food industry in Singapore, Asia, and globally\",\n    \"Raising awareness about real-world challenges in the food industry\",\n    \"Learning about food security, food sustainability, and food waste management\",\n    \"Interacting with industry professionals and regulatory bodies\",\n    \"Exploring food policies and issues around the world\"\n  ],\n  \"applications\": [\n    \"Addressing global food security challenges\",\n    \"Implementing sustainable practices in food production and distribution\",\n    \"Developing strategies to minimize food waste\",\n    \"Engaging with food regulatory frameworks and policies\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CV1012",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understand fluid statics and the principles governing stationary fluids\",\"Learn the fundamentals of elementary fluid dynamics\",\"Apply the momentum equation to analyze fluid flow situations\",\"Conduct dimensional analysis and understand similitude in fluid systems\",\"Analyze internal flows and design piping and pump systems\"],\"applications\":[\"Design and analysis of piping systems in various industries\",\"Application of fluid dynamics principles in engineering fields such as civil, mechanical, and aerospace engineering\",\"Utilization of momentum equations in the optimization of fluid transport systems\",\"Implementation of dimensional analysis in experimental fluid mechanics and modeling\"]} \n```"
+  },
+  {
+    "courseCode": "SU3001",
+    "inferredSummary": "```json\n{\"objectives\":[\"To build analytical and planning skills to solve urban system management problems\",\"To link theory and practice of the course concepts\"],\"applications\":[\"Urban planners can apply the skills to manage urban systems and infrastructure effectively before and after urbanization to enhance livability in regions.\"]}\n```"
+  },
+  {
+    "courseCode": "CM1001",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understand fundamental concepts and organizing principles of chemistry\",\"Achieve a basic command of chemistry essential for advanced courses\",\"Develop familiarity with laboratory techniques and equipment\",\"Gain the ability to work independently and as part of a team\"],\"applications\":[\"Apply chemical concepts to real-world scenarios\",\"Utilize laboratory skills in practical situations\"]} \n```"
+  },
+  {
+    "courseCode": "CS0201",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to basic theories, concepts, principles, and contexts of human communication\",\n    \"Overview of fundamental communication principles and practices\",\n    \"Critical reflection and thinking about communication in personal and public contexts\",\n    \"Exploration of how communication has shaped society and personal lives\",\n    \"Understanding of key areas of specialty such as mass communication, promotional communication, interpersonal communication, organizational communication, intercultural communication, and communication in the era of new technologies\",\n    \"Cultivation of interest, curiosity, and enthusiasm for various facets of communication\"\n  ],\n  \"applications\": [\n    \"Applicable to many careers in communication-related fields\",\n    \"Understanding of communication principles can enhance interpersonal relationships in personal and professional settings\",\n    \"Skills gained can be applied in mass communication, promotional communication, and organizational communication contexts\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CS0204",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Fundamentals of writing for mass media\",\n    \"Writing news stories for print and broadcast\",\n    \"Writing public relations releases\",\n    \"Writing advertising copy\",\n    \"Understanding the differing needs of various media industries\",\n    \"Reinforcing principles of accuracy, honesty, and integrity in communication\",\n    \"Appreciation of clear, concise, and effective writing\"\n  ],\n  \"applications\": [\n    \"Writing for print and broadcast media\",\n    \"Creating effective public relations materials\",\n    \"Developing advertising content that resonates with diverse audiences\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "CS0209",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop working knowledge of the law in Singapore\",\n    \"Train to recognize potential trouble and know when you're safe\",\n    \"Practice defending decisions\",\n    \"Examine the development of Singapore's media law and its underlying policy rationales\",\n    \"Compare and contrast different approaches to media law internationally\",\n    \"Examine the role of media ethics standards as supplements or alternatives to regulation\",\n    \"Consider professional standards to uphold in media careers\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "CS2008",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand basic principles and methods of social scientific research\",\n    \"Acquire skills necessary for marketing, public relations, and communication campaigns based on research\",\n    \"Measure campaign effectiveness\",\n    \"Understand public discourse and policy debates that draw on research findings\",\n    \"Conduct research relevant to communication, marketing, and public relations fields\",\n    \"Apply research principles to social and behavioral sciences as well as physical and mathematical sciences\"\n  ],\n  \"applications\": [\n    \"Utilize research skills in marketing campaigns\",\n    \"Apply principles of research in public relations strategies\",\n    \"Measure the effectiveness of communication campaigns\",\n    \"Engage in informed public discourse as a citizen and consumer\",\n    \"Support academic careers and further graduate studies in research\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES3003",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the principles of geochemistry\",\n    \"Learn analytical chemistry as it relates to geology\",\n    \"Familiarize with governing equations in geochemistry\",\n    \"Explore typical applications in Earth Systems Sciences, including atmosphere, hydrosphere, biosphere, solid earth, and anthroposphere\",\n    \"Organize and present geochemical data\",\n    \"Write reports on geochemical problems\"\n  ],\n  \"applications\": [\n    \"Apply geochemical principles to solve practical problems in various Earth systems\",\n    \"Utilize geochemical analysis techniques in environmental science and resource management\",\n    \"Inform decision-making in fields such as geology, environmental science, and engineering\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES3203",
+    "inferredSummary": "{\n  \"objectives\": [\n    \"Gain foundational knowledge in genomics and its applications\",\n    \"Reflect on personal values related to life technologies\",\n    \"Develop creative thinking around how to communicate complex scientific ideas to the public\",\n    \"Appreciate the significance of diversity both within human populations and across nature\"\n  ],\n  \"applications\": [\n    \"Careers in public health\",\n    \"Life sciences\",\n    \"Medicine\",\n    \"Insurance\",\n    \"Risk assessment\",\n    \"Environmental policy\",\n    \"Studying biodiversity and species conservation\",\n    \"Informing policies for building a sustainable society\",\n    \"Impacting decisions around marriage, pregnancy, and health insurance\"\n  ]\n}"
+  },
+  {
+    "courseCode": "ES3306",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the effects of climate change on ecological processes\",\n    \"Explore the impact of CO2 fertilization on plant growth and interactions\",\n    \"Examine the consequences of nitrogen pollution on plant nutrition and soil nutrient availability\",\n    \"Analyze the pollution effects on aquatic systems and ocean acidification\",\n    \"Investigate the implications of land use change such as deforestation and habitat loss\",\n    \"Evaluate the interaction between climate warming and ecological interactions\",\n    \"Study the methods used by researchers to assess ecosystem effects of global change\"\n  ],\n  \"applications\": [\n    \"Application of ecological knowledge to address climate change impacts in various ecosystems\",\n    \"Implementation of sustainable practices in agriculture affected by CO2 fertilization and nitrogen pollution\",\n    \"Development of conservation strategies for aquatic systems facing pollution and ocean acidification\",\n    \"Guidance for land-use planning to mitigate habitat loss and ecosystem degradation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES4301",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the challenge of maintaining a balance between human population growth and biological diversity\",\n    \"Knowledge of the importance of protecting biological diversity at species and ecosystem levels\"\n  ],\n  \"applications\": [\n    \"Application of conservation strategies in industry and policymaking\",\n    \"Implementation of biodiversity protection measures in real-world scenarios\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES4303",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Familiarity with major marine habitats\",\n    \"Understanding of related taxa of organisms\",\n    \"Introduction to biogeochemical cycling for carbon, nitrogen, and phosphorus\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "ES5001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine the natural and human dimensions of hazards\",\n    \"Understand the causes of major natural hazards such as climate change, sea-level rise, and tectonics\",\n    \"Analyze the spatial and temporal distribution of natural hazards\",\n    \"Assess the risks posed to society by natural hazards\",\n    \"Explore possibilities for sustainable adaptation to natural hazards\"\n  ],\n  \"applications\": [\n    \"Risk assessment for communities vulnerable to natural hazards\",\n    \"Development of strategies for sustainable adaptation in urban planning and disaster management\",\n    \"Informing policy decisions related to climate change and environmental hazards\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES5002",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to the search for life in the solar system and beyond\",\n    \"Understanding biological processes that shape the environment of Earth\",\n    \"Exploring interpretations of what it means to be 'alive'\",\n    \"Learning about factors that limit habitability on Earth\",\n    \"Studying the diversity of organisms in extreme environments\",\n    \"Examining the role of biology in shaping Earth's environment in the geological past and present\",\n    \"Investigating the search for life on other worlds\",\n    \"Understanding synthetic biology and the creation of new lifeforms\",\n    \"Exploring scientific and cultural theories on the origin of life from abiotic conditions\",\n    \"Conducting group-based projects on non-human life trajectories in the solar system\"\n  ],\n  \"applications\": [\n    \"Application of knowledge in astrobiology and environmental science\",\n    \"Understanding sustainability under scenarios of global change\",\n    \"Contributing to research and discussions on extraterrestrial life and habitability\",\n    \"Utilizing knowledge in synthetic biology for innovative lifeform creation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "ES5003",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the structure of Singapore income tax\",\n    \"Understand the goods and services tax\",\n    \"Obtain working knowledge of key tax concepts and principles\",\n    \"Instill awareness of the impact of taxes on decision-making processes of businesses and individuals\",\n    \"Apply tax laws to ascertain the tax treatment of common business and personal transactions\",\n    \"Devise strategies for the minimization of tax costs\"\n  ],\n  \"applications\": [\n    \"Applying tax laws in business and personal transactions\",\n    \"Developing tax minimization strategies for businesses and individuals\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HH1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the meanings and frameworks of history\",\n    \"Analyze different interpretations and schools of thought in history\",\n    \"Critically examine traditional and new methods of studying history\",\n    \"Evaluate the relationship between history and contemporary issues\",\n    \"Engage in debates regarding the concepts, practices, and critiques of history\",\n    \"Gain insights from selected case studies related to the discipline of history\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HH1002",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the history of cultures in the Asia-Pacific regions from the rise of the state until 1800\",\n    \"Explore everyday life for ruling classes and subject populations in pre-colonial India, China, and Southeast Asia\",\n    \"Analyze scholarly accounts of family life, state-formation, sexuality, economics, and religion\",\n    \"Develop an intimate relationship with individuals and groups through literature from various contexts\",\n    \"Consider modern anthropological parallels to understand familial, cultural, social, and political worlds\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HH1004",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Survey major scientific and technological developments in various geographical and cultural contexts\",\n    \"Examine transformations in the study of astronomy, medicine, and natural philosophy\",\n    \"Compare approaches to knowledge and cultural values attached to science and technology in different societies\",\n    \"Place scientific and technological developments in their cultural, social, and political contexts\",\n    \"Survey technological innovation since the industrial revolution and its impact on human conditions\"\n  ],\n  \"applications\": [\n    \"Understanding how scientific and technological developments have shaped societies and cultures\",\n    \"Applying historical perspectives to contemporary scientific and technological issues\",\n    \"Utilizing knowledge of past innovations to inform current technological advancements and policies\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HH1006",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand larger themes in post-1500 global history\",\n    \"Explore comparative themes such as tradition versus modernization\",\n    \"Examine confrontations between Oriental and Occident, East and West\",\n    \"Analyze transformations of historical processes over the past five centuries\",\n    \"Discuss the significance of the year 1500 as a turning point in the modern global economy\",\n    \"Evaluate challenges to the notion of 1500 as a turning point\",\n    \"Appreciate the historical basis of the present time and its links to other history topics\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA08B",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop process skills in expression and visual articulation\",\n    \"Initiation into fashion design and illustration\",\n    \"Focus on the fundamentals of creating form\",\n    \"Controlling volume and surface treatments for the body\",\n    \"Experience illustrating and constructing wearable art works\"\n  ],\n  \"applications\": [\n    \"Creation of wearable art for personal expression\",\n    \"Application of fashion design principles in the industry\",\n    \"Illustration skills for marketing and design purposes\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAA08C",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn the history of expressive style in drawing\",\n    \"Understand current drawing practices in contemporary art\",\n    \"Develop and enhance studio art-making experience\",\n    \"Deepen understanding of the role of drawing in human development and art\",\n    \"Learn various traditional drawing techniques and materials\",\n    \"Experiment with alternative drawing materials\",\n    \"Acquire working methods, research skills, and technical knowledge\",\n    \"Recognize the importance of drawing in history and its relevance in contemporary art issues\"\n  ],\n  \"applications\": [\n    \"Use expressive drawing techniques in personal art projects\",\n    \"Apply research skills to explore the work of contemporary artists\",\n    \"Utilize various drawing materials in professional artistic practice\",\n    \"Incorporate understanding of drawing's role in art history into discussions or critiques\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAA08D",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn a brief history of abstraction in art\",\n    \"Understand why abstraction continues as a form in contemporary art\",\n    \"Explore personal ideas and preferences to enhance studio art-making experience\",\n    \"Learn basic painting techniques used in abstract artworks\",\n    \"Understand the use of alternative materials in art\",\n    \"Acquire working methods, research skills, and technical knowledge for creating artworks\",\n    \"Develop an understanding of abstraction in art and its relevance in contemporary and historical contexts\"\n  ],\n  \"applications\": [\n    \"Application of painting techniques and alternative materials in creating contemporary artworks\",\n    \"Development of a personal artistic style and expression through abstraction\",\n    \"Research skills applicable in art critique and analysis in professional settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAA18D",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Developing first-hand observation skills\",\n    \"Learning skills in measuring\",\n    \"Understanding proportion\",\n    \"Exploring tone and volume\",\n    \"Recognizing negative space\",\n    \"Achieving accuracy in drawing from observation\"\n  ],\n  \"applications\": [\n    \"Artistic representation in fine arts\",\n    \"Character design in animation and video games\",\n    \"Medical illustration and anatomy studies\",\n    \"Fashion illustration\",\n    \"Educational purposes in art classes\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAA18E",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop various first-hand observation skills\",\n    \"Create a range of drawings from portraits to still life depictions\",\n    \"Learn skills in measuring, proportion, tone, volume, and negative space\",\n    \"Develop a competency in making accurate drawings based on observation\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18H",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Technical skills related to the pre-production, production and post-production of painting\",\n    \"Understanding of the elements of art and principles of design\",\n    \"Historical references to Fine Art Painting practice\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18J",
+    "inferredSummary": "```json\n{\"objectives\":[\"Learn various techniques of watercolour painting\",\"Understand the beauty and ephemeral qualities of watercolour\",\"Develop basic drawing and painting skills\",\"Encourage experimental and gestural approaches to watercolour\",\"Appreciate the visual qualities of watercolour paintings\"],\"applications\":null}\n```"
+  },
+  {
+    "courseCode": "AAA18K",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Technical skills related to the conceptualization and visual articulation of signs, images, symbols and composition\",\n    \"Understanding of the elements of art and principles of design\",\n    \"Current and historical references to graphic design practice\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18L",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Technical skills related to the pre-production, production and post-production of silkscreen\",\n    \"Understanding of the elements of art and principles of design\",\n    \"Survey of graphic printing on paper and fabric\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18M",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Technical skills related to the pre-production, production, and post-production of batik\",\n    \"Understanding of the elements of art and principles of design\",\n    \"Learning about the historical references of Batik in relation to regional contexts\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18Q",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Investigate image making\",\n    \"Explore a range of printmaking techniques\",\n    \"Engage in continual and formative assessments\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAA18R",
+    "inferredSummary": "```json\n{\"objectives\": [\"Study of skills and knowledge pertinent to three-dimensional art\", \"Exploration of contemporary sculptural practices\"], \"applications\": None}\n```"
+  },
+  {
+    "courseCode": "AAA28J",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Skills for the production of clay works\",\n    \"Inquiry of various handbuilding techniques such as pinching, coiling, and slabwork\",\n    \"Finishing skills such as glazing and firing\",\n    \"Ability to accomplish small hand-formed vessels\"\n  ],\n  \"applications\": [\n    \"Artisan pottery production\",\n    \"Crafting custom ceramic pieces for home decor\",\n    \"Creation of functional clay items for everyday use\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAA28S",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn hand building and throwing skills for clay production\",\n    \"Develop finishing skills such as glazing and firing\",\n    \"Create small hand thrown vessels\"\n  ],\n  \"applications\": [\n    \"Production of ceramic art and functional pottery in the craft industry\",\n    \"Utilization of glazing and firing techniques in pottery businesses\",\n    \"Application of hand building and throwing skills in art therapy and educational settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAC18A",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the origin and development of Chinese calligraphy\",\n    \"Learn about various styles of Chinese calligraphy\",\n    \"Study the lives and styles of prominent calligraphers\",\n    \"Master the use of the Chinese brush\",\n    \"Practice techniques in writing basic strokes\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAE18C",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the different parts of the English sentence\",\n    \"Exploring how parts of sentences relate to each other\",\n    \"Studying individual words, phrases, and clauses\",\n    \"Identifying key features of major constituents of English sentences\",\n    \"Learning about the formal and functional approaches to grammar\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAE18E",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to the scientific study of human language\",\n    \"Overview of the major branches of linguistics\",\n    \"Focus on the history and structure of English\",\n    \"Understanding how language relates to the mind, society, and education\",\n    \"Emphasis on connections between various branches of linguistics\",\n    \"Foundation for further linguistic investigations\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAE28B",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine major forms and genres in children's literature\",\n    \"Focus on important traditions, themes, and conventions\",\n    \"Explore relevance to linguistic development of young readers\",\n    \"Study Western and Asian oral and written traditions\",\n    \"Analyze fairy tales, fables, myths, fantasy literature, and picture books\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAE28E",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the relationship between language and learning\",\n    \"Explore how teachers can use language effectively to promote learning\",\n    \"Identify which language or types of language should be taught in school\",\n    \"Examine why some students learn the language of schooling more readily than others\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAF08A",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn about Dikir Barat, Malay Dance, and Angklung\",\n    \"Understand the concept of creation and shared arts experience within Malay culture\",\n    \"Acquire individual and ensemble skills\",\n    \"Foster an appreciation for Malay Performing Arts\",\n    \"Nurture confidence to perform in a cultural showcase\"\n  ],\n  \"applications\": [\n    \"Performing in cultural showcases or festivals\",\n    \"Engaging in community events that celebrate Malay culture\",\n    \"Utilizing ensemble skills in collaborative artistic projects\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAG28C",
+    "inferredSummary": "```json\n{\"objectives\":[\"Introduce the concepts relevant to tourism and globalization\",\"Apply theoretical frameworks to analyze contemporary issues of the globalization of tourism\",\"Explore the dynamic relationship between globalization, transnational tourism corporations, and the state and civil society\",\"Assess the economic, political and social ramifications of power and inequality in international tourism\"],\"applications\":null}\n```"
+  },
+  {
+    "courseCode": "AAG28E",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the basic concepts of Geographic Information Systems (GIS)\",\n    \"Learn to think spatially\",\n    \"Display spatially-referenced information\",\n    \"Analyze and manipulate spatial data\",\n    \"Understand human-environment interactions\"\n  ],\n  \"applications\": [\n    \"GIS can be used in urban planning to analyze land use and environmental impact.\",\n    \"Spatial analysis techniques can be applied in disaster management to assess risk and coordinate responses.\",\n    \"GIS tools are utilized in transportation for route optimization and traffic analysis.\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAG38A",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand urban theories and concepts\",\n    \"Analyze various urban policies and their implementation\",\n    \"Explore the adoption of technologies in urban environments\",\n    \"Study urban water management practices\",\n    \"Learn about creating liveable, sustainable, and smart cities\",\n    \"Examine Singapore's urban practices and its role as a model in Asia\"\n  ],\n  \"applications\": [\n    \"Application of urban theories and policies in city planning and management\",\n    \"Implementation of technologies for urban development and sustainability\",\n    \"Real-world case studies of urban water management systems\",\n    \"Fieldwork experience in understanding everyday urban life and practices\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI08C",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to the knowledge and tools for recording and arranging popular music\",\n    \"Exploration of recording and editing melodies, harmonies, and basic bass & drum patterns using software instruments\",\n    \"Use of Apple Loops to enhance arrangement ideas\",\n    \"Understanding of specific musical terms and concepts related to music arrangement\",\n    \"Development of technological content knowledge\",\n    \"Improvement of self-efficacy in musical abilities\"\n  ],\n  \"applications\": [\n    \"Application of recording and arranging skills in the music industry\",\n    \"Use of GarageBand for creating and producing music in real-life scenarios\",\n    \"Enhancement of personal music projects through learned arrangement techniques\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI16A",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop an informed understanding of musics across different traditions, styles, and genres\",\n    \"Enhance cross-cultural sensitivity in the study of musics\",\n    \"Establish foundational skills in harmony and counterpoint for music writing\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAI16B",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to Western musical practices\",\n    \"Understanding musical practices in a social and historical context\",\n    \"Engagement in creating, performing, and responding to music\",\n    \"Experiencing and reflecting on specific musical practices\",\n    \"Viewing musical practices from culturally situated and practice-specific contexts\",\n    \"Constructivist approach to knowledge in music education\"\n  ],\n  \"applications\": [\n    \"Application of knowledge in teaching music in diverse cultural contexts\",\n    \"Facilitating music education that acknowledges historical and social influences\",\n    \"Developing reflective practices in music performance and appreciation\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI16C",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding Western musical practices\",\n    \"Creating, performing, and responding to music\",\n    \"Exploring the construction of greater/lesser in musical traditions\",\n    \"Analyzing the ramifications of musical constructions\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAI16G",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop skills in melody writing\",\n    \"Learn arrangement techniques\",\n    \"Understand composition structuring\",\n    \"Analyze factors contributing to effective composition\",\n    \"Explain compositions through logical thinking\"\n  ],\n  \"applications\": [\n    \"Composing music for live performances\",\n    \"Arranging compositions for various ensembles\",\n    \"Applying theoretical concepts in practical music settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI28C",
+    "inferredSummary": "```json\n{\n    \"objectives\": [\n        \"Develop practical skills in percussion playing\",\n        \"Learn to play a range of percussion instruments\",\n        \"Enhance ensemble playing abilities\"\n    ],\n    \"applications\": [\n        \"Performance in musical ensembles\",\n        \"Participation in percussion-related events or competitions\",\n        \"Application of skills in music education or therapy\"\n    ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI38C",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduction to playing the Classical guitar\",\n    \"Reading basic notation\",\n    \"Understanding and recognizing chord symbols\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "AAI38D",
+    "inferredSummary": "```json\n{\"objectives\":[\"Study of choral repertoire from all periods\",\"Concentration on vocal and choral techniques as related to musical styles\",\"Preparation and presentation of concerts\",\"Continuous assessment of attendance and participation\",\"Audition requirements for course entry\"],\"applications\":[\"Participation in choir enhances teamwork and collaboration skills\",\"Application of vocal techniques in various musical styles in performance settings\",\"Experience in concert preparation applicable to event organization in the arts\",\"Performance skills transferable to other musical or theatrical contexts\"]}\n```"
+  },
+  {
+    "courseCode": "AAI38J",
+    "inferredSummary": "```json\n{\"objectives\":[\"Rehearsing in a symphonic band setting\",\"Performing a wide range of repertoire\",\"Continuous assessments of attendance and performance\",\"Auditioning for band placement\"],\"applications\":[\"Performance in orchestras or bands\",\"Music education and teaching\",\"Event entertainment and live performances\",\"Collaboration and teamwork in musical settings\"]}\n```"
+  },
+  {
+    "courseCode": "AAI38Q",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Gain insights and practical experience on healthy voice usage\",\n    \"Optimize speaking and singing voice\",\n    \"Approach basic problems in voice quality and analyze issues in voice use\",\n    \"Become attuned to the physical process of voice production\",\n    \"Learn techniques from the McClosky Voice Method\"\n  ],\n  \"applications\": [\n    \"Maintaining healthy, resilient voices for performing musicians, speakers, and teachers\",\n    \"Resolving vocal problems without surgery\",\n    \"Modifying vocal habits to rebuild and enhance speaking and singing voices\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "AAI38R",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop a strong foundation in conducting\",\n    \"Master baton technique\",\n    \"Conduct score study\",\n    \"Apply conducting knowledge across a wide range of musical styles\",\n    \"Conduct with poise and confidence in concert settings\",\n    \"Revisit fundamental aspects of conducting and musicianship in a spiral learning fashion\"\n  ],\n  \"applications\": [\n    \"Conducting music ensembles in concerts and performances\",\n    \"Leading various musical styles in professional or educational settings\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HY1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examination of fundamental philosophical issues\",\n    \"Foundation for further philosophical inquiry\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HY1002",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand proper reasoning and evaluation of arguments\",\n    \"Learn the principles of formal logic\",\n    \"Analyze and resolve logical paradoxes\",\n    \"Evaluate claims about non-existent objects\"\n  ],\n  \"applications\": [\n    \"Improving critical thinking skills in various fields such as law, philosophy, and computer science\",\n    \"Applying formal logic in decision-making processes and argument construction\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HY2003",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understanding key philosophical ideas in major Chinese philosophical traditions\",\"Exploring the influences among Confucianism, Daoism, Mohism, Legalism, Buddhism, Neo-Confucianism, and Contemporary Chinese Philosophy\",\"Learning about major philosophical arguments in Chinese thought\",\"Familiarity with key philosophical terms, debates, and theories in Chinese history\"],\"applications\":null}\n```"
+  },
+  {
+    "courseCode": "HY2015",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine and evaluate various theories of well-being\",\n    \"Understand the complexities involved in defining welfare\",\n    \"Critically assess the strengths and weaknesses of different well-being theories\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HY3010",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the nature of science\",\n    \"Exploring major theories about the nature of science, including those of the logical empiricists, Karl Popper, and Thomas Kuhn\",\n    \"Examining contemporary topics in philosophy of science such as social studies of science, science and values, and ethics of science\",\n    \"Gaining a nuanced understanding of how science produces knowledge\",\n    \"Developing critical thinking skills regarding the status and role of science in society\"\n  ],\n  \"applications\": [\n    \"Application of philosophy of science to problems in the science of well-being\",\n    \"Application of philosophy of science to climate science\",\n    \"Critical evaluation of the ethical implications of scientific practices in various fields\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HA1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Core concepts and issues of international relations\",\n    \"International history\",\n    \"Causes of war and peace\",\n    \"International political economy\",\n    \"International rules and norms\",\n    \"Foreign policy making\",\n    \"Contemporary and future problems in the international system\",\n    \"Territorial disputes\",\n    \"The trading system\",\n    \"Development and human security\",\n    \"Evaluating contemporary international issues\"\n  ],\n  \"applications\": [\n    \"Understanding the dynamics of international relations in a political context\",\n    \"Analyzing foreign policy decisions and their implications on global affairs\",\n    \"Applying knowledge of international political economy in trade negotiations\",\n    \"Addressing territorial disputes and conflicts in a diplomatic manner\",\n    \"Formulating policies that promote human security and development\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HA1002",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine major texts and thinkers in Western political thought\",\n    \"Raise questions about political order and authority\",\n    \"Understand the nature of individual rights\",\n    \"Explore the roots of government authority\",\n    \"Analyze the circumstances of legitimate revolution\",\n    \"Justify religious tolerance\",\n    \"Define political ideals such as liberty, equality, and justice\",\n    \"Critically assess the strengths and weaknesses of various political thinkers and their philosophical approaches\",\n    \"Gain a critical perspective on contemporary political phenomena\"\n  ],\n  \"applications\": [\n    \"Inform and challenge analysis of current political phenomena\",\n    \"Provide a framework for understanding historical and contemporary political problems\",\n    \"Facilitate discussions on rights, government authority, and democratic ideals in various industries including politics, law, and education\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HA1012",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Introduce students to the fundamentals of political science\",\n    \"Acquire theoretical, conceptual, and empirical tools for political analysis\",\n    \"Understand essential political ideas and principles\",\n    \"Enable application of political concepts to contemporary political life\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HA2003",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the domestic politics of Southeast Asian nations\",\n    \"Examine the historical factors shaping the political landscape of Southeast Asia\",\n    \"Analyze the impact of colonialism, modernity, nationalism, and war on the region's politics\",\n    \"Study the construction of Southeast Asia as a geo-political entity\"\n  ],\n  \"applications\": [\n    \"Inform policy-making and diplomatic relations in Southeast Asia\",\n    \"Support academic research and analysis in political science and international relations\",\n    \"Enhance understanding of regional dynamics for businesses operating in Southeast Asia\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HA2004",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand major theoretical frameworks in international relations\",\n    \"Analyze causal mechanisms of past and current international events\",\n    \"Cultivate a social scientific perspective on international relations\",\n    \"Examine the evolution of international relations theories, particularly in the Asian region\",\n    \"Apply international relations theories to contemporary issues in the 21st century\"\n  ],\n  \"applications\": [\n    \"Inform policy-making and strategic planning in international affairs\",\n    \"Enhance analytical skills for understanding global dynamics\",\n    \"Apply theoretical frameworks to assess real-world international events and trends\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HP1000",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understanding biological bases of behaviour\",\"Exploring sensation and perception\",\"Examining memory processes\",\"Analyzing thought and language\",\"Studying social behaviour\",\"Evaluating intelligence and motivation\",\"Investigating learning theories\",\"Assessing personality development\"],\"applications\":null}\n```"
+  },
+  {
+    "courseCode": "HP1100",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understanding of empirical research methodology in psychology\",\"Knowledge of basic statistical techniques used in psychology research\",\"Ability to design psychological studies\",\"Skills in data analysis using SPSS\",\"Familiarity with scientific inquiry processes\"],\"applications\":[\"Application of research methods in psychology to real-world psychological assessments and interventions\",\"Use of statistical techniques for data analysis in various psychology-related fields\",\"Implementation of designed studies for hypothesis testing in practical settings\",\"Utilization of SPSS for data analysis in academic and professional research environments\"]}\n```"
+  },
+  {
+    "courseCode": "HP2200",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the biological mechanisms underlying the mind\",\n    \"Learn the structure and function of the nervous system\",\n    \"Associate biological knowledge with human abilities such as perception, movement, and inferring mental states\",\n    \"Achieve interdisciplinary synthesis and disciplinary depth in psychology\"\n  ],\n  \"applications\": [\n    \"Applying knowledge of biological psychology to address real-world issues related to cognition and behavior\",\n    \"Utilizing understanding of the nervous system in fields like healthcare, education, and mental health\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HP2500",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Survey major approaches to human personality\",\n    \"Understand classical and contemporary themes in personality psychology\",\n    \"Explore psychodynamic theories\",\n    \"Examine behavioral models\",\n    \"Learn about humanistic theories\",\n    \"Study trait theories\",\n    \"Investigate social learning theories\",\n    \"Explore personality perspectives indigenous to cultures in Asia\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HP3203",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine the psychological relationship with the natural world\",\n    \"Understand key characteristics of the relationship between humans and the environment\",\n    \"Learn the role of psychology in understanding human behavior towards the environment\",\n    \"Apply a social science perspective to sustainability issues\",\n    \"Explore how people respond to nature and interact with the environment\",\n    \"Understand reasons behind unsustainable behavior\",\n    \"Identify approaches to foster improved sustainable behavior\"\n  ],\n  \"applications\": [\n    \"Relevant to careers in social problems, management, and research\",\n    \"Application of psychological principles to address environmental concerns\",\n    \"Strategies to promote sustainable behavior in various industries\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HS1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Develop the sociological imagination\",\n    \"Understand the biological basis of behavior in the context of society\",\n    \"Explore social relationships and institutional forms of social organization\",\n    \"Examine the norms and constraints governing social life\",\n    \"Recognize the agency of individuals as social actors\",\n    \"Gain a comparative understanding of societal forms and cultural traditions\",\n    \"Analyze key features of modern life and its transformations\"\n  ],\n  \"applications\": [\n    \"Inform social policy and community development initiatives\",\n    \"Enhance understanding of social dynamics in organizational settings\",\n    \"Apply sociological concepts to address societal issues and challenges\",\n    \"Utilize knowledge of cultural diversity in multicultural environments\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HS1002",
+    "inferredSummary": "```json\n{\"objectives\":[\"Understanding the historical formation of Singapore\",\"Analyzing the evolution of Singapore as a colonial society\",\"Exploring the development of Singapore as a modern nation-state\",\"Examining the making of 'Singaporeans' and 'Singapore culture'\",\"Understanding the patterns of social order and dynamics of social change\",\"Analyzing the relationships between political rule, economic structure, and cultural life\"],\"applications\":null}\n```"
+  },
+  {
+    "courseCode": "HS1003",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand sociological theories and methods.\",\n    \"Examine social problems in a global context.\",\n    \"Analyze the social construction of social problems.\",\n    \"Explore the implications of poverty and inequality.\",\n    \"Investigate the roles of work, occupations, and social welfare.\"\n  ],\n  \"applications\": [\n    \"Apply sociological perspectives to assess and address social issues in various sectors.\",\n    \"Use knowledge of social problems to inform policy-making and social interventions.\",\n    \"Utilize research methods to study and propose solutions to global social challenges.\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HS2001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Examine the theoretical foundations of sociology\",\n    \"Understand the key ideas and perspectives of classical social theorists\",\n    \"Analyze the basic features of social life and the making of modern society\",\n    \"Explore the contributions of Karl Marx, Emile Durkheim, and Max Weber\",\n    \"Consider the social and intellectual contexts of classical theorists\",\n    \"Assess the relevance of classical social theory for analyzing contemporary social change\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HS2009",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the key principles of the life course perspective\",\n    \"Apply the life course perspective empirically\",\n    \"Examine various factors affecting individuals over time, including historical and social factors\",\n    \"Analyze the interconnectedness of lives and the disparities between social groups\",\n    \"Explore methodological tools for evaluating life course processes\",\n    \"Discriminate between different drivers of societal change over time\",\n    \"Investigate select topics crucial to life course analysis, including the integration of biomarkers\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HD0103",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understand the historical relationship between technology and the creative arts.\",\n    \"Analyze the impact of the computational turn on artists, art historians, and heritage practitioners.\",\n    \"Explore the ethical questions surrounding AI in art and the future of museums and galleries.\",\n    \"Engage in critical thinking about the democratization of the discipline and potential new forms of colonialism.\",\n    \"Participate in a hands-on project that applies innovative thinking to complex research investigations.\"\n  ],\n  \"applications\": [\n    \"Apply digital technologies to art history and cultural heritage practices.\",\n    \"Utilize web-based methods for the dissemination of knowledge in the humanities.\",\n    \"Collaborate on trans-disciplinary projects that integrate computational tools in creative arts.\"\n  ]\n}\n```"
+  },
+  {
+    "courseCode": "HR1001",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Study key works of art in a global field across periods spanning ca. 2500 BCE to the contemporary\",\n    \"Analyse art objects by situating them within debates and discourses specific to their production and reception\",\n    \"Learn different methodological approaches and major theoretical frameworks such as postcolonialism, feminism, post-digital inquiry, surveillance theories, and ecocriticism\",\n    \"Understand core concepts like representation, mimesis, modernism, race, spectacle, surveillance, resistance, and post-truth\",\n    \"Develop foundational skills pertaining to analytical writing including framing an argument and compiling a bibliography\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HR2001",
+    "inferredSummary": "{\n  \"objectives\": [\n    \"Develop literacy over a range of visual representations\",\n    \"Consider aesthetics, symbolic attributes, and cultural/historical significances\",\n    \"Study the dynamics, themes, and complexities of Southeast Asian art\",\n    \"Conduct independent research\",\n    \"Engage in critical thinking\",\n    \"Deliver oral presentations\",\n    \"Complete written tests and assignments\"\n  ],\n  \"applications\": [\n    \"Foundation for further research and study of art in Southeast Asia\",\n    \"Understanding of cultural and historical contexts in art for professionals in art history, curation, and education\"\n  ]\n}"
+  },
+  {
+    "courseCode": "HR2009",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Learn about the history of exhibitions\",\n    \"Compare museum and independent curatorial approaches\",\n    \"Examine contexts/conditions specific to the curating of contemporary art\",\n    \"Understand contemporary curating practices in Singapore and Southeast Asia\"\n  ],\n  \"applications\": null\n}\n```"
+  },
+  {
+    "courseCode": "HR2010",
+    "inferredSummary": "```json\n{\n  \"objectives\": [\n    \"Understanding the historical development of museums from medieval treasuries to the Renaissance cabinet of curiosities\",\n    \"Examining the establishment of museums during high colonialism in both the West and the East\",\n    \"Analyzing issues related to collecting and displaying artifacts\",\n    \"Learning about museum education and its significance\",\n    \"Studying current display patterns and educational practices in Singapore museums\",\n    \"Developing educational resources and programs for diverse age groups\"\n  ],\n  \"applications\": [\n    \"Applying theoretical knowledge in the design and implementation of museum education programs\",\n    \"Conducting practical assessments of museum displays and educational practices in real-world settings\",\n    \"Creating engaging educational resources for different audiences in museums\"\n  ]\n}\n```"
+  }
+]

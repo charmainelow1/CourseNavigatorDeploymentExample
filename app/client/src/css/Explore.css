@@ -1,0 +1,211 @@
+/* {
+    outline: 1px solid red;
+}*/
+
+.explore-page .center {
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.explore-page .course-card {
+    background-color: var(--color-surface);
+    width: 350px;
+    padding: 15px;
+    padding-bottom: 0;
+    border-radius: 20px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+} 
+
+.course-meta {
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 15px;
+    line-height: 1.2em;
+    height: calc(1.2em * 2);
+    margin-bottom: 10px;
+}
+
+.course-meta p {
+    font-weight: bold;
+}
+
+.explore-page .course-card p {
+    color: var(--color-text);
+    margin: 0;
+    text-align: left;
+}
+
+.course-card .buttons-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+  width: 100%;
+}
+
+.course-description {
+    color: var(--color-text);
+    margin: 0;
+    text-align: left;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.1em;
+    height: calc(1.1em * 5 + 2px);
+
+}
+
+.explore-page .save-course-button {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
+    margin-top: 20px;
+    margin-left: 0;
+    background-color: var(--color-surface);
+}
+
+.full-text-button {
+    width: 100px;
+    height: 30px;
+    font-size: 11px;
+    margin-top: 20px;
+    margin-right: 0;
+    color: var(--color-muted);
+    background-color: var(--color-surface);
+}
+
+.full-text-button:hover {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.explore-page .recommended {
+    align-items: center;
+}
+
+.explore-page .recommended-courses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  gap: 5px;
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;        
+}
+
+.extra-filters {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+.saved-courses-filter {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--color-muted) !important;
+}
+
+.saved-courses-filter:hover {
+    background-color: var(--color-primary) !important;
+}
+
+.saved-courses-filter.active {
+    background-color: var(--color-primary) !important;
+}
+
+
+.saved-courses-filter p {
+    color: var(--color-text);
+    margin: 0;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.explore-page .search-bar input {
+    width: 400px;
+    height: 35px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 20px;
+    border: none;
+    outline: none;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.explore-page .course-type-dropdown {
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 20px;
+    border: none;
+    outline: none;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.saved-courses-filter {
+    font-size: 15px;
+    width: fit-content;
+    padding: 10px;
+    height: fit-content;
+    border-radius: 15px;
+    background-color: var(--color-surface);
+    white-space: nowrap;
+    margin: 0 5px 10px;
+}
+
+.saved-courses-filter.active {
+    background-color: var(--color-primary);
+}
+
+.filter-labels {
+    width: 500px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.filter-labels label {
+    padding: 5px 15px;
+    border-radius: 8px;
+    height: 30px;
+    width: 100px;
+    margin-right: 20px;
+}
+
+/*.mpe-label {
+    background-color: #6366f1; 
+}
+
+.bde-label {
+    background-color: #fbbf24;
+}
+
+.core-label {
+    background-color: #4ade80;
+}
+
+.explore-page .active-tab {
+    background-color: #4ade80;
+}*/
+
+/*.course-type-tabs button {
+    height: 40px;
+    width: 80px;
+    font-size: 15px;
+    border-radius: 5px;
+}*/
